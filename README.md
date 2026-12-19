@@ -23,9 +23,9 @@ Tecplot360-ZH-Agent.zip，核对 SHA-256 后解压，按包内 AGENT.md 检测�
 <table>
 <thead><tr><th width="50%">汉化前 · English</th><th width="50%">汉化后 · 简体中文</th></tr></thead>
 <tbody>
-<tr><td align="center"><img src="docs/images/view-en.jpg" alt="View 英文菜单及快捷键"></td><td align="center"><img src="docs/images/view-zh.jpg" alt="视图中文菜单，保留原快捷键"></td></tr>
+<tr><td align="center"><img width="344" src="docs/images/view-en.png" alt="View 英文菜单及快捷键"></td><td align="center"><img width="349" src="docs/images/view-zh.png" alt="视图中文菜单，保留原快捷键"></td></tr>
 <tr><td colspan="2" align="center"><strong>视图菜单</strong>　命令名称变为中文，Ctrl+F 等快捷键保持不变。</td></tr>
-<tr><td align="center"><img src="docs/images/performance-en.jpg" alt="Performance 英文设置窗口"></td><td align="center"><img src="docs/images/performance-zh.jpg" alt="性能中文设置窗口，显示渲染、按需加载、变量求导和状态信息"></td></tr>
+<tr><td align="center"><img width="342" src="docs/images/performance-en.png" alt="Performance 英文设置窗口"></td><td align="center"><img width="311" src="docs/images/performance-zh.png" alt="性能中文设置窗口，显示渲染、按需加载、变量求导和状态信息"></td></tr>
 <tr><td colspan="2" align="center"><strong>性能设置</strong>　对照查看按需加载、内存阈值和变量求导选项。</td></tr>
 </tbody>
 </table>

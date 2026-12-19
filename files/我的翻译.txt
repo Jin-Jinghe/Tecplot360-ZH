@@ -1,0 +1,12 @@
+# Tecplot 个人翻译。用记事本修改，保存为 UTF-8。
+# 左边是英文原文，右边是你希望显示的中文。每行一条。以 # 开头的行不生效。
+# 改好后在快捷宏面板双击“中文 / English”切回英文，再双击一次切到中文。
+# 想恢复默认译名，请在行首加 # 并保存，再重新切换。
+# Slices=切面
+# Contour=等值线与填色
+# Streamtraces=流线
+# Mesh=网格
+# Zone Style=区域样式
+# Slice Details=切片设置
+# Export=导出
+# Show primary slice=显示主切片

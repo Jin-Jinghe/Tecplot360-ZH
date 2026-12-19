@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.mcr -text
+*.tsv -text
+*.ps1 -text
+*.txt -text
+*.dll binary
+*.zip binary

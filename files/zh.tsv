@@ -1,0 +1,3438 @@
+3D Axis Limits	三维坐标轴范围
+3D Multi-Frames	三维多图帧
+3D Orientation Axis	三维方向坐标轴
+3D View Details	三维视图设置
+About Add-Ons	关于插件
+About Tecplot 360 EX	关于 Tecplot 360 EX
+Add Control Point	添加控制点
+Advanced 3D Control	高级三维控制
+Advanced Quick Edit Tool	高级快速编辑工具
+Alter	修改
+Analyze Error	误差分析
+Assign XYZ	指定 XYZ 坐标
+Auxiliary Data	辅助数据
+Axial Duplication	绕轴复制
+Axial Rotation	绕轴旋转
+Axis	坐标轴
+Blanked Zones	已屏蔽区域
+Blanking	数据屏蔽
+Bring to Front	置于顶层
+Calculate Particle Paths and Streaklines	计算粒子轨迹和脉线
+Calculate Turbulence Functions	计算湍流函数
+Calculate Variables	计算变量
+Center	居中
+Chat with Support	联系技术支持
+Circle	圆形
+Circular	圆形区域
+Collect Anonymous Usage Data	收集匿名使用数据
+Contour Lines	等值线
+Contour/Multi-Coloring	等值线与多色填色
+Copy	复制
+Copy View	复制视图
+Create Multiple Frames	创建多个图帧
+Create New Frame	新建图帧
+Create Zone	创建区域
+Cut	剪切
+Data Fit	数据拟合
+Data Set Info	数据集信息
+Delete	删除
+Delete Active Frame	删除当前图帧
+Delete Current Color Map	删除当前色图
+Duplicate	创建副本
+Edge	边缘
+Edit Active Frame	编辑当前图帧
+Edit Time Strands	编辑时间序列
+Ellipse	椭圆
+Enable Diagnostic Logging	启用诊断日志
+Exit	退出
+Export	导出
+Export All Custom Color Maps	导出所有自定义色图
+Extract	提取
+Extract Flow Features	提取流场特征
+FEA Post-Processing	有限元后处理
+Field Variables	场变量
+Fit All Frames to Workspace	所有图帧适应工作区
+Fit Everything	显示全部
+Fit Selected Frames to Workspace	所选图帧适应工作区
+Fit Surfaces	适应表面
+Fluid Properties	流体属性
+Fourier Transform	傅里叶变换
+Frame Linking	图帧联动
+Frames sidebar	图帧侧栏
+Geometry and Boundaries	几何与边界
+IJK Blanking	IJK 屏蔽
+IJK-Planes	IJK 平面
+Image/Georeferenced image	图像或地理配准图像
+Import Color Maps	导入色图
+Interpolate	插值
+Inverse-Distance	反距离插值
+Iso-Surfaces	等值面
+Iso-Surfaces Over Time	等值面随时间变化
+Key Frame Animation	关键帧动画
+Kriging	克里金插值
+Label Points and Cells	标注点和单元
+Last	上一视图
+Legend	图例
+License Agreement	许可协议
+License Roaming	许可证漫游
+Light source	光源
+Linear	线性插值
+Load Data	加载数据
+Load Remote Data	加载远程数据
+Load Settings	加载设置
+Load frame style	加载图帧样式
+Macro Scripting Guide	宏脚本指南
+Measure Angle	测量角度
+Measure Distance	测量距离
+Mirror	镜像
+My Tecplot	我的 Tecplot
+New Layout	新建布局
+Open Layout	打开布局
+Pages sidebar	页面侧栏
+Paper Setup	纸张设置
+Paste	粘贴
+Paste View	粘贴视图
+Perform Integration	执行积分
+Performance	性能
+Play Macro/Script	运行宏或脚本
+Plot sidebar	绘图侧栏
+Polyline	折线
+Polyline Over Time	折线随时间变化
+Precise Line	精确线段
+Primary/Right Color	主色／右侧颜色
+Print	打印
+Privacy Policy	隐私政策
+Probe At	指定位置探测
+Probe To Create Time Series Plot	探测并生成时间序列图
+Probe sidebar	探测侧栏
+PyTecplot Connections	PyTecplot 连接
+PyTecplot Guide	PyTecplot 指南
+Quick Macros	快捷宏
+RGB Coloring	RGB 着色
+Recent Layouts	最近使用的布局
+Record Macro	录制宏
+Record PyTecplot	录制 PyTecplot
+Rectangle	矩形
+Rectangular	矩形
+Reference Values	参考值
+Remove Control Point	移除控制点
+Rename Current Color Map	重命名当前色图
+Reset 3D Axes	重置三维坐标轴
+Reset to contour level min/max	重置到等值级范围
+Reset to contour variable min/max	重置到等值变量范围
+Reset to non-blanked contour variable min/max	重置到未屏蔽变量范围
+Rotate	旋转
+Ruler/Grid	标尺与网格
+Save Layout	保存布局
+Save Layout As	布局另存为
+Save Settings	保存设置
+Save frame style	保存图帧样式
+Scatter	散点
+Secondary/Left Color	辅色／左侧颜色
+Send Time Series Data To New Frame	将时间序列发送到新图帧
+Send to Back	置于底层
+Set Control Point Color	设置控制点颜色
+Show Bounding Boxes for Enabled Volume Zones with No Style	显示已启用但无样式的体区域包围框
+Size/Font	大小与字体
+Slice	切片
+Slices	切片
+Smooth	平滑
+Specify Equations	指定方程
+Spreadsheet	数据表
+Square	正方形
+Stream	流线
+Streamtraces	流线
+Streamtraces Over Time	流线随时间变化
+Subzone	子区域
+Tecplot 360 EX Help	Tecplot 360 EX 帮助
+Tecplot 360 EX Licensing	Tecplot 360 EX 许可
+Tensor Eigensystem	张量特征系统
+Text	文字
+Tile Frames	平铺图帧
+Time	时间
+Translate/Magnify	平移与缩放
+Undo	撤销
+Undo Style Change	撤销样式更改
+Unsteady Flow Options	非稳态流选项
+Use Extended Load Data Dialog	使用扩展数据加载对话框
+Value Blanking	按值屏蔽
+Variable	变量
+Vector	矢量
+View/Debug Macro	查看或调试宏
+Welcome Screen	欢迎界面
+Write Data	写出数据
+Write Data as Formatted Text	写出格式化文本数据
+Zone	区域
+Zone Style	区域样式
+Zones	区域
+Axis Details	坐标轴设置
+Contour & Multi-Coloring Details	等值线与多色填色设置
+Iso-Surface Details	等值面设置
+Slice Details	切片设置
+Streamtrace Details	流线设置
+Animate	动画
+Area	区域
+Bands	色带
+Bar Charts	柱形图
+Cell Center Values	单元中心值
+Contour	等值线
+Contour and Shade	等值线与着色
+Curves	曲线
+Definition	定义
+Definitions	定义
+Effects	效果
+Error bars	误差棒
+Face Neighbor	相邻面
+Grid	网格线
+Indices	索引
+Integration	积分
+Labels	标签
+Levels and Color	级别与颜色
+Line	线条
+Lines	线条
+Mesh	网格
+Mesh and Vector	网格与矢量
+Other	其他
+Placement	布置
+Points	点
+Range	范围
+Rod/Ribbon	管线与条带
+Shade	表面着色
+Surfaces	表面
+Symbols	符号
+Term Line	终止线
+Ticks	刻度
+Timing	时间设置
+Title	标题
+Variable Values	变量值
+Volume	体数据
+Zone/Cell Info	区域与单元信息
+* - Value is Interpolated	* 表示插值结果
+3D axis box padding	三维轴框留白
+<body> Info: <ul style="margin-left: -20px; margin-top: 5px;"> <li style=" margin-bottom: 5px;">Single click in plot to create a streamtrace at point clicked.</li> <li>Click and drag in the plot to create a rake of streamtraces.</li> </ul> </body>	在图中单击可添加单条流线，按住鼠标拖动可成排添加流线。
+<html><head/><body><p>Info: </p><ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"><li style=" margin-top:5px; margin-bottom:12px; margin-left:-20px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Randomly distributes points proportional to the surface cell density among all active zones.</li></ul></body></html>	按表面网格密度在全部活动区域随机分布种子点。
+<html><head/><body><p>Info: </p><ul style="margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;"><li style=" margin-top:5px; margin-bottom:12px; margin-left:-20px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Randomly distributes points proportional to the surface cell density among selected objects.</li></ul></body></html>	按表面网格密度在所选对象上随机分布种子点。
+Active	启用
+Active termination line	启用的终止线
+Add	添加
+Add Level	添加级别
+Adjust length, spacing, arrowheads, etc	调整长度、间距和箭头等
+Align axis with	坐标轴对齐方式
+Align labels with contour line	标签沿等值线排列
+Align next user-positioned label	对齐下一个手动定位的标签
+Alignment	对齐方式
+All R-axes	所有径向轴
+Anchor	锚点
+Angle	角度
+Angle (deg)	角度（度）
+Animation Direction	动画方向
+Animation speed (frames/sec)	动画速度（帧/秒）
+Antialiasing	抗锯齿
+Apply	应用
+Approximate continuous	近似连续
+Arrowhead size (%)	箭头大小 (%)
+Arrowhead spacing (%)	箭头间距 (%)
+Arrowheads are drawn on the nearest integration step	箭头绘制在最近的积分步上
+Auto 3D edge assignment	自动分配三维边
+Auto spacing	自动间距
+Auto redraw	自动重绘
+Automatically adjust axis ranges to nice values	自动调整坐标轴范围为规整数值
+Axis line	轴线
+Banded	分段
+Bars	柱形
+Black	黑色
+Bottom	底部
+Cancel	取消
+Cell	单元
+Cell Info	单元信息
+Character	字符
+Clear	清除
+Clear All Contour Labels	清除所有等值线标签
+Clip data to axis	按坐标轴裁剪数据
+Close	关闭
+Color	颜色
+Color Cutoff	颜色截断
+Color map adjustments	色图调整
+Color map distribution method	色图分布方式
+Color map options	色图选项
+Continuous	连续
+Contour level range	等值级范围
+Contour Levels	等值级
+Contour lines by	等值线依据
+Contour number	等值线编号
+Contour Type	等值类型
+Contour value	等值线值
+Contour values at endpoints	端点处等值线值
+Contour variable	等值变量
+Contour variable range	等值变量范围
+Convert to 256 colors	转换为 256 色
+Copy Map	复制映射
+Create Map	创建映射
+Create Streamtrace(s)	创建流线
+Create rake	成排创建
+Create streamtraces with format	流线创建方式
+Current origin	当前原点
+Current step	当前步
+Current value	当前值
+Cutoff above	上限截断
+Cutoff below	下限截断
+Dash skip	虚线间隔
+Dashed negative lines	负值用虚线
+Define iso-surfaces using	等值面定义依据
+Delete All	全部删除
+Delete Last	删除最后一项
+Delete Map	删除映射
+Dependency	比例联动
+Dependent	联动
+Depth	深度
+Details	详细设置
+Direction	方向
+Dot color	点颜色
+Dot size (cm)	点大小 (cm)
+Draw Stream Term Line	绘制流线终止线
+Draw axis in both directions	双向绘制坐标轴
+Draw iso-surfaces at	等值面位置
+Draw perpendicular axis	绘制垂直轴
+EPS preview image settings	EPS 预览图设置
+Encoding	编码
+End	结束
+End origin	终止原点
+Ending value	终值
+Enter three points or use probe tool to define slice rotation	输入三个点或使用探测工具定义切片旋转
+Enter width	输入宽度
+Erase behind labels	清除标签背景
+Export dimensions	导出尺寸
+Export format	导出格式
+Extra precision	附加精度
+Extract Slices	提取切片
+Fill behind axes	填充坐标轴背景
+Fill color	填充颜色
+Fill grid area	填充网格区域
+Fill label background	填充标签背景
+Fill viewport	填满视口
+Flood by	填色依据
+Font	字体
+Force extra sorting for all 3D frames	所有三维图帧强制额外排序
+Format	格式
+Generate automatic labels (with each redraw)	每次重绘时自动生成标签
+Go to Step	跳至指定步
+Greyscale depth	灰度位深
+Grid border bottom	网格下边框
+Grid border end	网格终边
+Grid border left	网格左边框
+Grid border right	网格右边框
+Grid border start	网格起边
+Grid border top	网格上边框
+Gridline color	网格线颜色
+Gridline cut-off (R%)	网格线截断 (R%)
+Gridline draw order	网格线绘制顺序
+Gridlines	网格线
+Groups	组
+Header font	标题字体
+Header text	标题文字
+Height	高度
+Help	帮助
+High-order element settings	高阶单元设置
+Image	图像
+Image type	图像类型
+Include zebra shading	包含斑马纹着色
+Increment	增量
+Independent	独立
+Inner circle	内圆
+Integration steps	积分步数
+Label continuous<br>colors position	连续色标<br>标签位置
+Label skip	标签间隔
+Label with	标签内容
+Larger file better quality	文件较大，质量较高
+Left	左侧
+Legend Box	图例框
+Length (%)	长度 (%)
+Level skip	级别间隔
+Lighting	光照
+Lighting effect	光照效果
+Limit animation speed to	动画限速
+Line Color	线条颜色
+Line Pattern	线型
+Line spacing	行距
+Line Thickness (%)	线宽 (%)
+Load Variables	加载变量
+Major ticks	主刻度
+Mapping Style	映射样式
+Margin	边距
+Max	最大
+Max steps	最大步数
+Max, max	最大，最大
+Max, min	最大，最小
+Maximum	最大值
+Min	最小
+Min, max	最小，最大
+Min, min	最小，最小
+Min/Max	最小/最大
+Min/max scaling factor	最小/最大缩放系数
+Minimum	最小值
+Minimum step size	最小步长
+Minor gridlines	次网格线
+Minor ticks	次刻度
+No probe data is available	暂无探测数据
+Non-blanked Min/Max	未屏蔽最小/最大值
+None	无
+Normal	法向
+Number Format	数字格式
+Number font	数字字体
+Number of Cycles	循环次数
+Number of dashed lines to draw<br>between solid lines	实线之间的虚线数
+Number of minor ticks	次刻度数
+Number of seed points	种子点数
+Number of slices	切片数量
+Number of steps	步数
+Number of streamtraces	流线数量
+Number of subdivision levels	细分层数
+OK	确定
+Obey clipping setings	遵循裁剪设置
+Obey source zone blanking	遵循源区域屏蔽设置
+Offset (%)	偏移量 (%)
+Offset from line (%)	距线偏移量 (%)
+Opposite edge	对边
+Optimize for file size	优化文件大小
+Optimize for speed	优化速度
+Orient labels	调整标签方向
+Origin	原点
+Outer circle	外圆
+Override	覆盖
+Override band colors	覆盖色带颜色
+Paper	纸张
+Pattern length (%)	线型长度 (%)
+Pattern length for dashed lines (%)	虚线线型长度 (%)
+Play	运行
+Point 1	点 1
+Point 2	点 2
+Point 3	点 3
+Position (%)	位置 (%)
+Position along line (%)	沿线位置 (%)
+Precision	精度
+Preserve axis length when changing range	调整范围时保持轴长
+Probe 3 points	探测三点
+Probe to set rotation	探测并设置旋转
+Quality (1-100)	质量 (1–100)
+R-Origin	径向原点
+Rake end position	成排流线终点
+Redistribute Control Points Evenly	均匀分布控制点
+Redraw	重绘
+Region	范围
+Remove Selected	移除所选项
+Render type	渲染类型
+Repeat cycles	重复循环
+Reset	重置
+Reset Delta	重置增量
+Reset Range	重置范围
+Reset Size/Dependency	重置大小与联动
+Resize automatically	自动调整大小
+Resolution (dpi)	分辨率 (dpi)
+Reverse	反转
+Reverse axis direction	反向坐标轴
+Right	右侧
+Rod points	管线节点数
+Rod/ribbon width	管线或条带宽度
+Rotation	旋转
+Seed streamtraces	布置流线种子
+Selection criteria	选择条件
+Separate color bands	分隔色带
+Set Gradient Range	设置渐变范围
+Set Levels	设置级别
+Shape	形状
+Show	显示
+Show Title On	显示标题位置
+Show X-Axis	显示 X 轴
+Show arrowheads on lines	显示线条箭头
+Show axis box	显示轴框
+Show axis line	显示轴线
+Show color cutoff levels	显示颜色截断级别
+Show Contour	显示等值线
+Show contour flood	显示等值填色
+Show Contour Legend	显示等值图例
+Show contours	显示等值线
+Show dashes	显示虚线
+Show derived objects	派生对象
+Show Edge	显示边缘
+Show effects	显示效果
+Show grid border	显示网格边框
+Show group 1	显示第 1 组
+Show header	显示标题
+Show intermediate slices	显示中间切片
+Show label at axis intersection	在坐标轴交点显示标签
+Show labels	显示标签
+Show labels on	标签显示位置
+Show line on opposite edge	在对边显示线条
+Show mapping layers	映射图层
+Show markers	显示标记
+Show Mesh	显示网格
+Show paths	显示路径
+Show precise dot grid	显示精确点阵
+Show primary slice	显示主切片
+Show Shade	显示表面着色
+Show solid plane while dragging (faster)	拖动时显示实心平面（较快）
+Show start/end slices	显示起始和结束切片
+Show streamtraces	显示流线
+Show termination line	显示终止线
+Show ticks on	刻度显示位置
+Show vectors	显示矢量
+Show zone layers	区域图层
+Size	大小
+Size (%)	大小 (%)
+Size factors	尺寸系数
+Skip to solid	实线间隔
+Slice location	切片位置
+Slice rotation	切片旋转
+Slice through	切片经过
+Slider range	滑块范围
+Smaller file lower quality	文件较小，质量较低
+Snap to	吸附到
+Snap to orientation view	切换到预设视角
+Solution time	求解时间
+Some Color	颜色
+Spacing	间距
+Start	起始
+Start origin	起始原点
+Starting value	初值
+Step (degrees)	步长（度）
+Step size	步长
+Steps per cycle	每周期步数
+Stop	停止
+Streamtrace Start Position	流线起点
+Supersample factor (2-16)	超采样倍数 (2–16)
+Surface generation method	表面生成方式
+Tangent vectors	切向矢量
+Text color	文字颜色
+Theta	方位角
+Theta Mode: Degrees	方位角单位为度
+Theta period	方位角周期
+Theta value on circle right	圆右侧方位角
+Thickness (%)	厚度 (%)
+Tick Mark and Label Spacing	刻度与标签间距
+Tick direction	刻度方向
+Tick marks and label spacing	刻度与标签间距
+Time anchor	时间锚点
+Time delta	时间增量
+Time end	结束时间
+Time start	起始时间
+To Bottom	移至底部
+To Top	移至顶部
+Top	顶部
+Translucency	半透明
+Transparent zebra color	透明斑马纹颜色
+Type	类型
+Use light source shading	使用光源着色
+Use Lighting Effect	使用光照效果
+Use log scale	使用对数刻度
+Use multiple color tables	使用多个颜色表
+Use Text	使用文字
+Use Translucency	使用半透明
+Use Variable Name	使用变量名
+Use width of image on screen	采用屏幕图像宽度
+Use zone line pattern	使用区域线型
+Value	数值
+Value 1	数值 1
+Value 2	数值 2
+Value 3	数值 3
+Vector Details	矢量设置
+Vector head style	箭头样式
+Vector type	矢量类型
+Viewport position (%)	视口位置 (%)
+White	白色
+Width	宽度
+X to Y ratio	X 与 Y 比例
+X to Z ratio	X 与 Z 比例
+X-axis	X 轴
+X/Y-axis value	X/Y 轴值
+XY dependent	XY 联动
+XYZ dependent	XYZ 联动
+Y-axis	Y 轴
+Z-axis	Z 轴
+Zebra color	斑马纹颜色
+Zone Info	区域信息
+ZoneNumber/Name	区域编号/名称
+frames/second	帧/秒
+1-Bit Gray	1 位灰度
+256 Colors	256 色
+2D Cartesian	二维直角坐标
+3D Cartesian	三维直角坐标
+4-Bit Gray	4 位灰度
+8-Bit Gray	8 位灰度
+All Polygons (Preserves Mesh)	全部多边形（保留网格）
+All Triangles (Avoids Holes)	全部三角形（避免孔洞）
+All Frames	全部图帧
+Allow Quads (Smoother Contours)	允许四边形（等值线更平滑）
+Anchor at midpoint	锚定中点
+Arbitrary	任意平面
+At Angle	指定角度
+Auto	自动
+Average cell flood	单元平均值填色
+Backward	反向
+Best Float	自动浮点
+Both	双向
+Bounce	往返
+By Entering IJK Positions	输入 IJK 位置
+By Entering XYZ Positions	输入 XYZ 位置
+Color map divisions	色图分段
+Contour Group Levels	等值组级别
+Cube	立方体
+Current Frame	当前图帧
+Dash dot	点划线
+Dash dot dot	双点划线
+DashDot	点划线
+DashDotDot	双点划线
+Dashed	虚线
+Delta	增量
+Diamond	菱形
+Dotted	点线
+Exponent	指数
+Filled	实心
+Float	浮动
+Flood	填色
+Forward	正向
+Frame%	图帧百分比
+Gradient	渐变
+GrayScale	灰度
+Head only	仅箭头
+Head at point	箭头在点上
+Hollow	空心
+Horizontal	水平
+Huge	特大
+I-Planes	I 平面
+In	向内
+Integer	整数
+J-Planes	J 平面
+K-Planes	K 平面
+Large	大
+Left triangle	左三角形
+Lines flood	等值线与填色
+Lines and flood	等值线与填色
+Long dash	长虚线
+LongDash	长虚线
+Loop	循环
+Medium	中等
+Modern	现代
+Octahedron	八面体
+On Surfaces of Active Objects	活动对象表面
+On Surfaces of Selected Objects	所选对象表面
+On/Off	开/关
+Out	向外
+Paneled	分面
+Parallel	平行
+Perpendicular	垂直
+Plain	普通
+Plus	加号
+Point	点
+Polar Line	极坐标曲线
+Primary value flood	主值填色
+Progressive	渐进式
+Raw User Defined	用户原始定义
+Right triangle	右三角形
+Sketch	草图
+Small	小
+Smooth with creases	保留折痕的平滑
+Solid	实线
+Specified increment	指定增量
+Sphere	球体
+Standard	标准
+Surface Line	表面流线
+Surface Zones	面区域
+Surfaces of Volume Zones	体区域表面
+Tail at point	尾端在点上
+Tiny	极小
+True Color	真彩色
+Two Color	双色
+Use LaTeX	使用 LaTeX
+User Defined	用户定义
+Using Streamtrace Placement Tool	使用流线布置工具
+Vertical	垂直
+Volume Line	空间流线
+Volume Ribbon	空间流带
+Volume Rod	空间流管
+Volume Zones	体区域
+Work area	工作区
+X-Planes	X 平面
+XY Line	XY 曲线
+Y-Planes	Y 平面
+Z-Planes	Z 平面
+<html>0: corner nodes only<br>1: natural nodes<br>>1: additional subdivision</html>	0 仅角节点，1 自然节点，大于 1 额外细分
+<html><head/><body><p>Reset slice location slider ranges ignoring blanking constraints.</p><p>Note: only available for X, Y and Z slice locations.</p></body></html>	忽略屏蔽条件重置滑块范围，仅适用于 X、Y、Z 切片。
+<html><head/><body><p>Reset slice location slider ranges obeying blanking constraints.</p></body></html>	按屏蔽条件重置切片位置滑块范围。
+<html><head/><body><p>Set the ranges and step sizes for the primary, start and end slice position controls.</p></body></html>	设置主切片、起始和结束切片的位置范围及步长。
+<html><head/><body><p>Specify custom contour legend header text. This is only available when the 'Header text' option is set to 'Use Text' or 'Use LaTeX'.</p></body></html>	自定义等值图例标题。仅在使用文字或 LaTeX 时可用。
+<html><head/><body><p>The 'Use Variable Name' option will set the legend header to the variable name that is assigned to the selected contour group. The 'Use Text' option allows specifying custom text, including dynamic text, and formatting tags. The 'Use LaTeX' option will display the legend header as a processed LaTeX expression.</p></body></html>	标题可采用当前等值变量名、自定义文字（含动态文字和格式标记）或 LaTeX 表达式。
+<html><head/><body><p>The increment or decrment step size for the slice location position fields.</p></body></html>	切片位置的增减步长。
+<html><head/><body><p>The maximum allowed value for the slice plane location.</p></body></html>	切片位置上限。
+<html><head/><body><p>The minimum allowed value for the slice plane location.</p></body></html>	切片位置下限。
+<html>High-order elements are considered for subdivision based on their node value range. Scaling factor values >1.0 multiply that range, increasing the probability of curved cells being subdivided. Default = 1.0</html>	按节点值范围决定高阶单元是否细分。缩放系数大于 1 时更容易细分曲面单元，默认值为 1。
+Add Control Points	添加控制点
+Add Single Level	添加单个级别
+Add a single or rake of streamtraces	添加单条或成排流线
+Add Contour Level	添加等值级
+Add Text	添加文字
+Adjust tool	调整工具
+Automatic redraw of plot area	自动重绘绘图区
+Change time step	改变时间步
+Contour levels, color, bands, lines, labels and legend	设置等值级、颜色、色带、线条、标签和图例
+Create a new frame	创建新图帧
+Create circle geometries	创建圆形
+Create ellipse geometries	创建椭圆
+Create polylines geometry	创建折线
+Create rectangle geometries	创建矩形
+Create square geometries	创建正方形
+Create streamtrace termination line	创建流线终止线
+Current time value	当前时间值
+Default preset view	默认预设视角
+Delete a contour level	删除等值级
+Edge minimum crease angle	边缘最小折角
+Enter 3 points to define the orientation of the arbitrary slice	输入三点确定任意切片的方向
+Export to File	导出到文件
+Go to end	跳至结尾
+Go to end time step	跳至最后一个时间步
+Go to start	跳至开头
+Go to start time step	跳至第一个时间步
+Insert image/georeferenced image	插入图像或地理配准图像
+Interactive slicing tool	交互式切片工具
+Iso-surface definition, contour, shade, mesh, vector and animation	设置等值面定义、等值线、着色、网格、矢量和动画
+Label contour lines	标注等值线
+Launch the polar-plot mapping style dialog	打开极坐标曲线映射样式窗口
+Launch the xy-plot mapping style dialog	打开 XY 曲线映射样式窗口
+Launch the zone style dialog	打开区域样式窗口
+Lighting intensity, contrast and specular highlights	光照强度、对比度和镜面高光
+Manage Color Maps	管理色图
+Move light source tool	移动光源工具
+Number formatting options are not applicable for the current probe info view	当前探测信息视图不适用数字格式选项
+Options for specifying content of legend header	设置图例标题内容
+Pause	暂停
+Probe 3 points to define slice angle	探测三点确定切片角度
+Redraw all frames	重绘全部图帧
+Remove Control Points	移除控制点
+Remove Selected Level	移除所选级别
+Rollerball rotation	轨迹球旋转
+Rotate about X-Axis	绕 X 轴旋转
+Rotate about Y-Axis	绕 Y 轴旋转
+Rotate about Z-Axis	绕 Z 轴旋转
+Selector tool	选择工具
+Set plot type for active frame	设置当前图帧的绘图类型
+Show contour layer	显示等值线图层
+Show edge layer	显示边缘图层
+Show iso-surfaces	显示等值面
+Show lighting	显示光照
+Show mesh layer	显示网格图层
+Show polar-plot line layer	显示极坐标曲线图层
+Show polar-plot symbol layer	显示极坐标符号图层
+Show scatter layer	显示散点图层
+Show shade layer	显示表面着色图层
+Show slices	显示切片
+Show translucency	显示半透明效果
+Show vector layer	显示矢量图层
+Show xy-plot bar chart layer	显示 XY 柱形图层
+Show xy-plot error bar layer	显示 XY 误差棒图层
+Show xy-plot line layer	显示 XY 曲线图层
+Show xy-plot symbol layer	显示 XY 符号图层
+Slice definition, contour, shade, mesh, vector and animation	设置切片定义、等值线、着色、网格、矢量和动画
+Spherical rotation	球面旋转
+Step backward	后退一步
+Step forward	前进一步
+Streamtrace placement, style, timing, term line, integration and animation	设置流线布置、样式、时间、终止线、积分和动画
+The precision field is not applicable for the selected Format	当前格式不适用精度设置
+Time animation details	时间动画设置
+Tool to probe data	数据探测工具
+Translate data in active frame	平移当前图帧中的数据
+Twist rotation	扭转
+Vector variables, length, spacing, arrowheads and animation	设置矢量变量、长度、间距、箭头和动画
+XY axes dependency relationship. ​Note: axes cannot be dependent on one another when using log scale	XY 轴联动关系。使用对数刻度时坐标轴不能相互联动。
+XY preset view	XY 预设视角
+XZ preset view	XZ 预设视角
+YZ preset view	YZ 预设视角
+Zoom in/out data in active frame	缩放当前图帧中的数据
+Group Number	组编号
+Line Thickness	线宽
+Map Name	映射名
+Map Number	映射编号
+Mesh Color	网格颜色
+Mesh Type	网格类型
+Pattern Length	线型长度
+Radius Variable	半径变量
+Show Map	显示映射
+Show zone	显示区域
+Show in Legend	图例中显示
+Sort	排序
+Theta Variable	方位角变量
+Which X-Axis	X 轴选择
+Which Y-Axis	Y 轴选择
+X-Axis Variable	X 轴变量
+Y-Axis Variable	Y 轴变量
+Zone Name	区域名称
+Zone Number	区域编号
+File	文件
+Edit	编辑
+View	视图
+Plot	绘图
+Insert	插入
+Data	数据
+Frame	图帧
+Options	选项
+Scripting	脚本
+Tools	工具
+Analyze	分析
+Quick Macro Panel	快捷宏面板
+Pages	页面
+Probe	探测
+Frames	图帧
+Load	加载
+Open	打开
+Save	保存
+Save As	另存为
+Import	导入
+Save Image	保存图像
+Export Image	导出图像
+Select File	选择文件
+Save File	保存文件
+Open File	打开文件
+Open Data File	打开数据文件
+Load Data Files	加载数据文件
+Choose a File	选择文件
+Export File	导出文件
+Select Export File	选择导出文件
+Select File to Export	选择要导出的文件
+Select Data Loader	选择数据加载器
+Select Loader	选择加载器
+Data Loader	数据加载器
+Load Data File(s)	加载数据文件
+Load Data File	加载数据文件
+File name	文件名
+File Type	文件类型
+Files of type	文件类型
+Save as type	保存类型
+Auto - Select a Tecplot macro	Auto - 选择 Tecplot 宏
+English / Chinese	中英文切换
+Language ZH-EN	中英文切换
+XY	XY
+Show Legend	显示图例
+Show Group	显示组
+Edge Color	边缘颜色
+Edge Type	边缘类型
+Show Vector	显示矢量
+Show scatter	显示散点
+Flood Coloring	填色方式
+Line Group	线条组
+Flood Group	填色组
+Scatter Color	散点颜色
+Symbol Shape	符号形状
+Symbol Size	符号大小
+Vector Color	矢量颜色
+Surface Color	表面颜色
+Shade Color	着色颜色
+Surfaces to Plot	绘制表面
+Points to Plot	绘制点
+Surface Translucency	表面透明度
+All	全部
+Select all	全选
+Deselect All	取消全选
+New	新建
+Yes	是
+No	否
+On	开
+Off	关
+Default	默认
+Browse	浏览
+Advanced	高级
+Next	下一步
+Back	返回
+Finish	完成
+Change	更改
+Remove	移除
+Assign	指定
+Replace	替换
+Append	追加
+Save Changes	保存更改
+Discard	放弃更改
+Save changes to layout before closing?	关闭前保存布局更改吗？
+Error	错误
+Warning	警告
+Information	信息
+Message	消息
+All Zones	全部区域
+Active Zones	活动区域
+Selected Zones	所选区域
+All Variables	全部变量
+Variables	变量
+Data Set	数据集
+New Data Set	新数据集
+Append to Current Data Set	追加到当前数据集
+Reset Style	重置样式
+Read Data	读取数据
+Data Load Options	数据加载选项
+Write Data Options	写出数据选项
+Data File Options	数据文件选项
+Format Options	格式选项
+Binary	二进制
+ASCII	ASCII 文本
+Include Text	包含文字
+Include Geometry	包含几何图形
+Include Custom Labels	包含自定义标签
+Include Data	包含数据
+Include Geometries	包含几何图形
+Include Auxiliary Data	包含辅助数据
+Include Data Set Auxiliary Data	包含数据集辅助数据
+Export Region	导出范围
+Export Setup	导出设置
+Animation	动画
+Width (pixels)	宽度（像素）
+Height (pixels)	高度（像素）
+Image Width	图像宽度
+Image Height	图像高度
+Compression	压缩
+Color Map	色图
+Color Maps	色图
+Contour Details	等值线设置
+axis limits	坐标轴范围
+edge details	边缘设置
+enter 3 points	输入三个点
+select variables	选择变量
+aspect ratio limit	纵横比上限
+aspect ratio reset	重置纵横比
+Axes	坐标轴
+background light (%)	环境光 (%)
+choose the vector variables	选择矢量分量
+field of view (deg)	视场角（度）
+force paneled effects when plotting light-source shaded cell flooding	绘制带光照的单元填色时强制使用分面效果
+force smooth effects when plotting light-source shaded continuous flooded contours	绘制带光照的连续等值填色时强制使用平滑效果
+include specular highlights	包含镜面高光
+intensity (%)	强度 (%)
+lift fractions	抬升比例
+line (%)	线条 (%)
+maintain object size during field of view changes	改变视场角时保持对象大小
+minimum crease angle (deg)	最小折角（度）
+optimizations	优化
+perform extra 3d sorting	执行额外的三维排序
+shininess (%)	光泽度 (%)
+show 3d orientation axis	显示三维方向坐标轴
+specular highlights	镜面高光
+surface color contrast (%)	表面颜色对比度 (%)
+symbol (%)	符号 (%)
+tangent vector (%)	切向矢量 (%)
+use perspective	使用透视
+view distance	观察距离
+view width	视图宽度
+viewer position	观察点位置
+x position (%)	X 位置 (%)
+y position (%)	Y 位置 (%)
+y-maximum, z-maximum	Y 最大，Z 最大
+y-maximum, z-minimum	Y 最大，Z 最小
+y-minimum, z-maximum	Y 最小，Z 最大
+y-minimum, z-minimum	Y 最小，Z 最小
+Fill Mode	填充模式
+First	第一项
+Font Size	字号
+Head Style	箭头样式
+I-index border	I 索引边界
+I-plane range	I 平面范围
+Index skip	索引间隔
+J-index border	J 索引边界
+J-plane range	J 平面范围
+K-index border	K 索引边界
+K-plane range	K 平面范围
+Lines by	线条依据
+Outline color	轮廓颜色
+Scatter size	散点大小
+Show edges	显示边缘
+Use lighting	使用光照
+Use surface translucency	使用表面透明度
+Use value blanking	使用按值屏蔽
+Vector tangents	切向矢量
+Viewport	视口
+Y value	Y 值
+Overlay	叠加
+Wireframe	线框
+Hidden line	消隐线
+Level	级别
+Slice Group	切片组
+Group	组
+Planes	平面
+Red	红色
+Green	绿色
+Blue	蓝色
+Cyan	青色
+Yellow	黄色
+Magenta	品红
+Custom	自定义
+Custom Color	自定义颜色
+More Colors	更多颜色
+Set Color	设置颜色
+Set to Constant	设为常数
+Set to Variable	按变量设置
+Select	选择
+Select None	全部取消
+Clear All	全部清除
+Invert Selection	反选
+Delete Selected	删除所选项
+Rename	重命名
+Edit Style	编辑样式
+Paste Style	粘贴样式
+Copy Style	复制样式
+Properties	属性
+Reset to Default	恢复默认
+Reset to Defaults	恢复默认值
+Apply to All	全部应用
+Apply to Selected	应用到所选项
+Expand All	全部展开
+Collapse All	全部折叠
+Expand	展开
+Collapse	折叠
+Zoom	缩放
+Fit	适应窗口
+Fit to Screen	适应屏幕
+Zoom In	放大
+Zoom Out	缩小
+Select All Zones	选择全部区域
+Save As Template	另存为模板
+Align	对齐
+Horizontal Alignment	水平对齐
+Vertical Alignment	垂直对齐
+Plot Type	绘图类型
+Redraw All	全部重绘
+New Frame	新建图帧
+Edit Frame	编辑图帧
+Delete Frame	删除图帧
+Redo	重做
+Right to left	从右到左
+Left to right	从左到右
+Variables/Range	变量与范围
+Enter Contour Levels	输入等值级
+Approximate levels for nice values	取近似级数，优先规整数值
+Exact levels	精确级数
+Exponential distribution	指数分布
+Level creation mode	级别生成方式
+Maximum level	最大级别
+Min, max, and delta	最小值、最大值及间隔
+Min, max, and number of levels	最小值、最大值及级数
+Minimum level	最小级别
+Number of levels	级数
+Range distribution	范围分布
+Linear distribution	线性分布
+Exponential	指数
+Logarithmic	对数
+Log	对数
+Add New Level	添加新级别
+Set Contour Levels	设置等值级
+Reset to nice values	重置为规整范围
+Reset to Data	根据数据重置
+Reset to Min/Max	按最小/最大值重置
+Reset to variable min/max	按变量范围重置
+Reverse Color Map	反转色图
+Set Min/Max	设置最小/最大值
+Remove All	全部移除
+Select Color	选择颜色
+Color Chooser	颜色选择器
+Edit Color	编辑颜色
+RGB Color	RGB 颜色
+RGB Color Variables and Range	RGB 颜色变量与范围
+Color Map Editor	色图编辑器
+Select Color Map	选择色图
+Paste Special	选择性粘贴
+Copy Image	复制图像
+Copy Plot	复制图形
+Copy to Clipboard	复制到剪贴板
+Copy as Image	复制为图像
+Select All Frames	选择全部图帧
+Select All Objects	选择全部对象
+Select Objects	选择对象
+View Data	查看数据
+Edit Data	编辑数据
+Data Set Information	数据集信息
+Frame Style	图帧样式
+Style	样式
+Change Style	更改样式
+Fit to Workspace	适应工作区
+Fit All	适应全部
+Reset View	重置视图
+Previous View	上一视图
+Next View	下一视图
+View Fit	适应视图
+Show All	全部显示
+Hide All	全部隐藏
+Hide	隐藏
+Show Sidebar	显示侧栏
+Dock	停靠
+Undock	浮动
+Float All	全部浮动
+Dock All	全部停靠
+Normal View	常规视图
+Full Screen	全屏
+Toolbars	工具栏
+File Toolbar	文件工具栏
+View Toolbar	视图工具栏
+Plot Toolbar	绘图工具栏
+Data Toolbar	数据工具栏
+Insert Toolbar	插入工具栏
+Close All	全部关闭
+Show All Zones	显示全部区域
+Hide All Zones	隐藏全部区域
+Edit Zone Style	编辑区域样式
+Show Selected Zones Only	仅显示所选区域
+Show Selected	显示所选项
+Hide Selected	隐藏所选项
+Select by Name	按名称选择
+Select by Index	按索引选择
+Select by Group	按组选择
+Sort Ascending	升序
+Sort Descending	降序
+Sort By	排序依据
+Zone Group	区域组
+Color by	着色依据
+Multi-Color	多色
+Multi	多色
+Double	双精度
+Single	单精度
+Constant	常数
+Uniform	均匀
+Normal to Surface	垂直于表面
+Surface	表面
+All Surfaces	所有表面
+Boundary Faces	边界面
+Exposed Cell Faces	外露单元面
+IJK Planes	IJK 平面
+All Cells	全部单元
+All Points	全部点
+All Nodes	全部节点
+Cell Centers	单元中心
+Surface Nodes	表面节点
+Nodes	节点
+Cells	单元
+Forward Only	仅正向
+Backward Only	仅反向
+Both Directions	双向
+Start Point	起点
+End Point	终点
+Step	单步
+Zoom to Fit	缩放至适应
+Axis Range	坐标轴范围
+Axis Title	坐标轴标题
+Major Gridlines	主网格线
+Show Gridlines	显示网格线
+Show Major Ticks	显示主刻度
+Show Minor Ticks	显示次刻度
+Fixed	固定
+Scientific	科学计数
+General	常规
+Custom Labels	自定义标签
+Degrees	度
+Radians	弧度
+Decimal	十进制
+Time/Date	时间与日期
+Date	日期
+Inside	内部
+Outside	外部
+Middle	中间
+Above	上方
+Below	下方
+Top Left	左上
+Top Right	右上
+Bottom Left	左下
+Bottom Right	右下
+Upper Left	左上
+Upper Right	右上
+Lower Left	左下
+Lower Right	右下
+Left Justify	左对齐
+Right Justify	右对齐
+Bold	粗体
+Italic	斜体
+Underline	下划线
+Font Family	字体
+Font Style	字形
+Border	边框
+Box Type	边框类型
+Filled Box	填充框
+Hollow Box	空心框
+Shadow	阴影
+Rounded	圆角
+No Box	无边框
+Line Style	线条样式
+Thin	细
+Thick	粗
+Solid Line	实线
+Short Dash	短虚线
+Dash	虚线
+Dot	点
+Cross	叉形
+Triangle	三角形
+Star	星形
+Filled Circle	实心圆
+Filled Square	实心方形
+Arrow	箭头
+Arrowhead	箭头
+Vector Variables	矢量变量
+Variable Assignment	变量分配
+X Variable	X 变量
+Y Variable	Y 变量
+Z Variable	Z 变量
+Show Axis	显示坐标轴
+Show Axes	显示坐标轴
+Coordinate System	坐标系
+Cartesian	直角坐标
+Polar	极坐标
+XY Plot	XY 图
+Load Data Options	数据加载选项
+Read Data Set	读取数据集
+Save Data	保存数据
+Save Data As	数据另存为
+Save Image As	图像另存为
+Select Data File	选择数据文件
+Select Data Files	选择数据文件
+Export Plot	导出绘图
+Export Options	导出选项
+Export As	导出为
+Plot Area	绘图区
+Current Page	当前页面
+All Pages	全部页面
+Entire Page	整页
+Image Size	图像尺寸
+Background color	背景颜色
+Transparent Background	透明背景
+Export Animation	导出动画
+Show Hidden Files	显示隐藏文件
+Folder	文件夹
+Directory	目录
+Name	名称
+Add to Favorites	添加到收藏夹
+New Folder	新建文件夹
+Refresh	刷新
+List	列表
+All Files	所有文件
+Preview	预览
+Description	说明
+Path	路径
+Read Only	只读
+Replace All	全部替换
+Select Format	格式
+Auto Detect	自动检测
+By Name	按名称
+By Position	按位置
+Data File	数据文件
+File Format	文件格式
+Load Data Set	加载数据集
+Load Layout	加载布局
+Quick Edit	快速编辑
+Quick Edit Tool	快速编辑工具
+Group Style	组样式
+Apply Settings	应用设置
+Restore Defaults	恢复默认设置
+Restore	恢复
+Delete All Streamtraces	删除所有流线
+Clear All Streamtraces	清除所有流线
+Add Streamtrace	添加流线
+Add Slice	添加切片
+Set as Default	设为默认
+Apply to All Zones	应用于全部区域
+Apply to Selected Zones	应用于所选区域
+Insert Unicode Control Character	插入 Unicode 控制字符
+Show Unicode Control Characters	显示 Unicode 控制字符
+Move Up	上移
+Move Down	下移
+Move to Top	移至顶部
+Move to Bottom	移至底部
+Add Page	添加页面
+New Page	新建页面
+Delete Page	删除页面
+Duplicate Page	复制页面
+Rename Page	重命名页面
+Rename Frame	重命名图帧
+Move to New Page	移至新页面
+Copy Frame	复制图帧
+Paste Frame	粘贴图帧
+Reset to Initial View	恢复初始视图
+Copy Coordinates	复制坐标
+Snap to Grid	吸附到网格
+Frame Details	图帧设置
+Line Map Style	曲线映射样式
+Line Mapping Style	曲线映射样式
+Probe Details	探测设置
+Tool Settings	工具设置
+Load Color Map	加载色图
+Save Color Map	保存色图
+Color Map Range	色图范围
+Duplicate Color Map	复制色图
+Rename Color Map	重命名色图
+Delete Color Map	删除色图
+Reset Color Map	重置色图
+Contour Legend	等值图例
+Color Legend	颜色图例
+Data Set Reader	数据集读取器
+File Selection	选择文件
+Aux Data	辅助数据
+Zone/Var Info	区域与变量信息
+Apply filter	应用筛选
+Blank inside the range specified	屏蔽指定范围内的数据
+Blank outside the range specified	屏蔽指定范围外的数据
+Bit	位
+Byte	字节
+Cell center	单元中心
+Layout	布局
+Line map	曲线映射
+Long int	长整型
+Short int	短整型
+Moving Least Squares	移动最小二乘法
+Node	节点
+Page	页面
+all corners are blanked	所有角点均被屏蔽
+any corner is blanked	任一角点被屏蔽
+is equal to	等于
+is greater than	大于
+is greater than or equal to	大于或等于
+is less than	小于
+is less than or equal to	小于或等于
+is not equal to	不等于
+primary value is blanked	主值被屏蔽
+Data set title	数据集标题
+Equation(s)	方程
+Exterior	外部
+Include value blanking	包含按值屏蔽
+Load Equations	加载方程
+Locked by	锁定方
+Percent of max	最大值百分比
+Remove <>'s	移除尖括号
+Save Equations	保存方程
+Show Auxiliary Data for	辅助数据来源
+Show constraint boundary	显示约束边界
+Trim cells along boundary	沿边界裁剪单元
+Use IJK blanking	启用 IJK 屏蔽
+Variable(s)	变量
+Zone(s)	区域
+Zones to Alter	待修改区域
+Blank entire cells when	整单元屏蔽条件
+Blank when	屏蔽条件
+Compute	计算
+Constraint	约束
+Default Equation Modifiers	默认方程选项
+Domain	范围
+Ending index (% of max)	结束索引（最大值百分比）
+FE derivative method	有限元求导方法
+Files or directories	文件或目录
+Filter zones	筛选区域
+Interior	内部
+IJK ranges	IJK 范围
+Ignore divide by zero errors	忽略除零错误
+Index value	索引值
+Index Ranges	索引范围
+New var location	新变量位置
+New var data type	新变量数据类型
+Num vars	变量数
+Num zones	区域数
+Remove data points according<br>to constraint settings	根据约束条件移除数据点
+Select IJK ranges using	IJK 范围选择方式
+Skip	间隔
+Starting index (% of max)	起始索引（最大值百分比）
+Time Strand	时间序列
+Total elements	单元总数
+Total points	点总数
+Variable Name	变量名
+Var Location	变量位置
+Var Range -- Active Zones	变量范围（活动区域）
+Var Range -- Selected Zone	变量范围（所选区域）
+Var Status	变量状态
+Var Type	变量类型
+Zone Type	区域类型
+I-Start	I 起点
+I-End	I 终点
+I-Index	I 索引
+I-Max	I 最大值
+I-Min	I 最小值
+IMax	I 最大值
+IMin	I 最小值
+J-Start	J 起点
+J-End	J 终点
+J-Index	J 索引
+J-Max	J 最大值
+J-Min	J 最小值
+JMax	J 最大值
+JMin	J 最小值
+K-Start	K 起点
+K-End	K 终点
+K-Index	K 索引
+K-Max	K 最大值
+K-Min	K 最小值
+KMax	K 最大值
+KMin	K 最小值
+<html>If enabled, the equation is processed even if it includes a division by zero. The result of 0/0 is 0, while other divide by zero operations result in the largest or smallest possible value depending on the sign of the dividend. If disabled, equations performing division by zero are not processed.</html>	启用时继续处理含除零的方程。0/0 取 0，其他除零按被除数符号取最大或最小可表示值。关闭时不处理含除零的方程。
+<html>The Green-Gauss method will be preferred for calculating derivatives of finite elements.  The calculation will fall back to Moving Least Squares for polygonal or polyhedral elements or higher order elements.  Moving Least Squares will also be used for second or higher order derivatives.<html>	有限元求导优先使用 Green-Gauss 法。多边形、多面体、高阶单元以及二阶以上导数改用移动最小二乘法。
+Make current values nice	将当前范围规整化
+Reset to non-blanked variable min/max	按未屏蔽数据范围重置
+Reset to zone min/max	按区域范围重置
+Reset to full range	重置为完整范围
+Reset to data range	按数据范围重置
+Clear selection	清除选择
+Clear filter	清除筛选
+Zoom to selection	缩放至所选对象
+Invert	反转
+Paste values	粘贴值
+Set to default	设为默认值
+Set to min	设为最小值
+Set to max	设为最大值
+Set to minimum	设为最小值
+Set to maximum	设为最大值
+Set value	设置数值
+Increment by	增加
+Decrement by	减少
+New value	新值
+Right-to-left	从右到左
+Left-to-right	从左到右
+Select Word	选中单词
+Wire frame	线框
+Mesh Only	仅网格
+Hidden	隐藏
+Full	完整
+Flood Only	仅填色
+Lines Only	仅等值线
+Lines with Flood	等值线与填色
+Both Sides	两侧
+All Sides	所有侧面
+Cell Centered	单元中心
+Nodal	节点
+Continuous Flood	连续填色
+Front	前面
+Front Only	仅正面
+Back Only	仅背面
+All Faces	全部面
+Exposed Faces	外露面
+Outer Surfaces	外表面
+All I-Planes	全部 I 平面
+All J-Planes	全部 J 平面
+All K-Planes	全部 K 平面
+Cartesian 3D	三维直角坐标
+Cartesian 2D	二维直角坐标
+Circle (Filled)	实心圆
+Plain Text	纯文本
+No Fill	不填充
+Background	背景
+Transparent	透明
+Panel	分面
+Gouraud	高洛德着色
+Flat	平面着色
+All cell centers	全部单元中心
+All connected nodes	全部相连节点
+Borders	边界
+Borders and creases	边界与折痕
+Boundary cell faces	边界单元面
+Creases	折痕
+Enter range	输入范围
+Enter skip	输入间隔
+Enter	手动输入
+IJ-Planes	IJ 平面
+IK-Planes	IK 平面
+JK-Planes	JK 平面
+Max only	仅最大值
+Min only	仅最小值
+No skip	不跳过
+Select Variable	选择变量
+Specific color	指定颜色
+Surface cell centers	表面单元中心
+RGB	RGB
+Multi 1	多色 1
+Multi 2	多色 2
+Multi 3	多色 3
+Multi 4	多色 4
+Multi 5	多色 5
+Multi 6	多色 6
+Multi 7	多色 7
+Multi 8	多色 8
+Outline	轮廓
+By variable	按变量
+By zone	按区域
+By group	按组
+Use variable	使用变量
+Use constant	使用常数
+Use color map	使用色图
+Primary color	主色
+Secondary color	辅色
+Default color	默认颜色
+Color by variable	按变量着色
+Maps	映射
+Scatter Legend	散点图例
+Contour Group	等值组
+Streamtrace	流线
+Iso-Surface	等值面
+Length	长度
+Number	编号
+Custom Text	自定义文字
+Adjust	调整
+Manual	手动
+Automatic	自动
+Choose File	选择文件
+Select Directory	选择目录
+Output File	输出文件
+Select Output File	选择输出文件
+Save Layout File	保存布局文件
+Save Plot As	绘图另存为
+Open File(s)	打开文件
+All Files (*)	所有文件 (*)
+Open Data	打开数据
+Open Files	打开文件
+Export to Image	导出为图像
+Save Animation	保存动画
+Variable derivation	变量求导
+Enable Statistics Overlay	叠加显示统计信息
+Fast (linear)	快速（线性）
+Memory threshold (%)	内存阈值（%）
+Show continuous status messages	连续显示状态消息
+Show continuous running coordinates	实时显示鼠标坐标
+Show Status Line	显示状态栏
+Show tool tips	显示工具提示
+Load On Demand	按需加载
+Unload strategy	卸载策略
+Auto Unload	自动卸载
+Never unload	从不卸载
+Minimize Memory Use	尽量少占内存
+Status information	状态信息
+Accurate (laplacian)	精确（拉普拉斯）
+Rendering	渲染
+Write Data As Text File	将数据写入文本文件
+Other Text	附加文本
+Value Separator	数值分隔符
+Choose Zones	选择区域
+Choose Variables	选择变量
+Choose Frames	选择图帧
+Include Frame Names	包含图帧名称
+Active Frame	当前图帧
+Selected Frames	选中的图帧
+Change Variable Format	更改变量格式
+Include Zone Names	包含区域名称
+Include Var Names	包含变量名称
+Comma	逗号
+Tab	制表符
+Space	空格
+Show Paper on Screen	在屏幕上显示纸张
+Show Grid	显示网格
+Grid Spacing	网格间距
+Show Ruler	显示标尺
+Ruler Spacing	标尺间距
+RGB Coloring Options	RGB 着色选项
+Mode	模式
+Specify R, G, and B	指定 R、G、B
+Specify RG, calculate B	指定 R、G，计算 B
+Specify RB, calculate G	指定 R、B，计算 G
+Specify GB, calculate R	指定 G、B，计算 R
+Variable Value Range	变量取值范围
+Minimum intensity	最小强度
+Maximum intensity	最大强度
+Animate IJK-Planes	IJK 平面动画
+Go to Index	跳至索引
+Start Index	起始索引
+Current index	当前索引
+End Index	结束索引
+Planes to animate	动画平面
+Letter	美式信纸
+Custom 1	自定义 1
+Custom 2	自定义 2
+Orientation	方向
+Portrait	纵向
+Landscape	横向
+Dimensions (inches)	尺寸（英寸）
+Use paper fill color when printing	打印时使用纸张填充色
+Paper fill color	纸张填充色
+View translation	视图平移
+Increment (%)	增量（%）
+View magnification	视图缩放
+Factor	倍数
+3D Rotate	三维旋转
+Psi	ψ 角
+Alpha	α 角
+Preset angles	预设角度
+Spherical angles	球面角度
+Center of rotation	旋转中心
+Rotate around	旋转轴
+Rotation step (degrees)	旋转步长（度）
+Extract Iso-Surfaces	提取等值面
+This option creates a new zone for each iso-surface in the active frame. All new zone names are generated automatically. Continue extraction?	将为当前图帧中的每个等值面新建一个区域并自动命名。继续提取吗？
+Extract Slice	提取切片
+Select slice group to extract	选择要提取的切片组
+Connected region	连通区域
+All connected regions are extracted into separate zones	将各连通区域分别提取为独立区域
+I-ordered if possible	尽量按 I 索引排列
+Requires surface slicing	需要对表面切片
+FE line segment	有限元线段
+All active slice groups	所有活动切片组
+Extract all active slice groups	提取所有活动切片组
+Create a zone for each	分别创建区域
+Resulting 1D zone type	生成的一维区域类型
+Slice is extracted into a single zone	将切片提取为单个区域
+Requires transient data	需要瞬态数据
+Current Solution Time	当前求解时间
+All solution times	全部求解时间
+Extract Subzone	提取子区域
+Source zone	源区域
+Index range from source zone	源区域索引范围
+Question	确认
+Blanking is not active. Do you want to continue?	当前未启用屏蔽。是否继续？
+Extract Precise Line	提取精确直线
+Extract to	提取至
+Number of points	点数
+Extract data points along a line through volume data or from points on the surface	沿穿过体数据的直线或从表面上的点提取数据
+Extract from	提取来源
+Please select a single geometry for the operation	请先选择一个几何对象再执行此操作
+Choose the variables to assign to the axes	请选择分配给各坐标轴的变量
+Show variable value	显示变量值
+Show index value	显示索引值
+Show cell labels	显示单元标签
+Show node labels	显示节点标签
+Color text by zone	按区域设置文字颜色
+Include text box	添加文本框
+Create Rectangular Zone	创建矩形区域
+Dimensions	尺寸
+Coordinates	坐标
+XMin	X 最小值
+XMax	X 最大值
+YMin	Y 最小值
+YMax	Y 最大值
+ZMin	Z 最小值
+ZMax	Z 最大值
+Create	创建
+Create Circular Zone	创建圆形区域
+Radial (I)	径向 (I)
+Circumferential (J)	周向 (J)
+Top to bottom (K)	从上到下 (K)
+Radius	半径
+X-Origin	原点 X
+Y-Origin	原点 Y
+Z Min	Z 最小值
+Z Max	Z 最大值
+Create Duplicate Zone	创建副本区域
+Zones to duplicate	待复制区域
+Select by time strand	按时间链选择
+Group and list zone(s) by strand ID	按时间链编号对区域分组并列出
+Add zones to existing strands	将区域添加到现有时间链
+Define angle between instances	指定副本间夹角
+The angle to duplicate zone(s) by	每次复制区域时旋转的角度
+Segments	分段数
+Number of segments in the 360 degree area	完整圆周内的分段数
+Number of segments to duplicate in the 360 degree area	完整圆周内要复制的分段数
+Full 360°	整周 360°
+Duplicate zone(s) evenly around the full 360 degrees of the specified axis	绕指定轴在整周内均匀复制区域
+Full or partial duplication around axis	绕轴整周或部分复制
+Create a total of	共创建
+Duplicate zone(s) around part of the specified axis	绕指定轴在部分角度内复制区域
+Number of segments to duplicate around specified axis	绕指定轴复制的分段数
+instances	个副本
+Offset angle	偏移角
+Angle to offset first duplicate zone	首个副本的角度偏移
+Create Mirror Zone	创建镜像区域
+Mirror axis	镜像轴
+Source zone(s)	源区域
+XY plane	XY 平面
+XZ plane	XZ 平面
+YZ plane	YZ 平面
+Text Anchor Location	文字锚点位置
+Coord Sys/Char Height	坐标系／字高
+Geometry	几何对象
+Cntr	中心
+Head	顶端
+Mid	中部
+Base	基线
+Zone Attachment	关联区域
+Scope	范围
+Frame/Frame	图帧／图帧
+Frame/Point	图帧／磅
+Grid/Grid	网格／网格
+Grid/Frame	网格／图帧
+Local	局部
+Global	全局
+Text Box Margin	文本框边距
+Text Line Spacing	文字行距
+Frame dimensions (paper ruler units)	图帧尺寸（纸张标尺单位）
+Left side	左边界
+Top side	上边界
+Show border	显示边框
+Header color	标题颜色
+Show background	显示背景
+Change foreground color when background color is the same	当前景色与背景色相同时更改前景色
+Frame name	图帧名称
+Set Links for Active Frame	当前图帧联动设置
+Frame size and position	图帧大小与位置
+3D plot view	三维视图
+Slice positions	切片位置
+X axis range	X 轴范围
+Iso-surface locations	等值面位置
+Y axis range	Y 轴范围
+XY axis position	XY 轴位置
+Value blanking constraints	数值屏蔽条件
+Polar plot view	极坐标视图
+Frame is member of group	图帧所属组
+Apply Settings to All Frames of this group	应用于本组全部图帧
+Apply Settings to Selected Frames of this group	应用于本组选中的图帧
+Between Frames	图帧之间
+Within Frame	图帧内部
+Axis style	坐标轴样式
+Gridline style	网格线样式
+Zone/map color between plot layers	图层间区域或映射的颜色
+Zone line pattern between plot layers	图层间区域线型
+Apply Settings to All Frames	应用于全部图帧
+Apply Settings to Selected Frames	应用于选中的图帧
+Tile	平铺
+Favor vertical aspect ratios	优先纵向排列
+Wrap around frame 1	围绕图帧 1 排列
+Favor horizontal aspect ratio	优先横向排列
+Tile for best square frames	尽量平铺为正方形图帧
+Place larger frame on top	将大图帧置于上方
+Place larger frame on the right	将大图帧置于右侧
+Place larger frame on the bottom	将大图帧置于下方
+Create frames of equal size	创建等大图帧
+Remove small frames and restore original view	移除小图帧并恢复原视图
+Set the amount of space occupied by the large frame	设置大图帧占用的空间
+Large frame size (%)	大图帧大小（%）
+Place larger frame on the left	将大图帧置于左侧
+Conductivity	热导率
+Viscosity	黏度
+Gamma	比热比
+Gas Constant	气体常数
+Specific Heat	比热容
+Incompressible	不可压缩
+Constant Value	常数
+Use Field Variable	使用场变量
+V Velocity	速度 V
+Angle of Attack	攻角
+Pressure	压力
+Temperature	温度
+Sound Speed	声速
+U Velocity	速度 U
+Mach Number	马赫数
+State Variables	状态变量
+Convective Variables	对流变量
+Velocity	速度
+Momentum	动量
+For	针对
+Stagnation Energy	总能量
+Not Used	未使用
+Use	使用
+Boundaries	边界
+Axisymmetric About Variable	轴对称变量
+Equals	等于
+Connect Adjacent Zones	连接相邻区域
+Nodal Proximity	节点邻近容差
+Default Boundary Condition	默认边界条件
+Inflow	流入
+Outflow	流出
+Wall	壁面
+Slip Wall	滑移壁面
+Symmetry	对称
+Extrapolated	外推
+Display Boundaries	显示边界
+Solution Time Levels	求解时间层
+Flow Solution is Steady-State	流场为稳态
+Group Zones by Time Step	按时间步对区域分组
+Parse Zone Names for Time Marker	从区域名解析时间标记
+Parse	解析
+Calculate	计算
+Normalize with Respect To	归一化依据
+No Normalization	不归一化
+Maximum Magnitude	最大模值
+Calculate on Demand	按需计算
+Integrate	积分
+Domain of Integration	积分域
+Integrand	被积函数
+Type of Integration	积分类型
+Length/Area/Volume	长度／面积／体积
+Scalar Integral	标量积分
+Average	平均值
+Mass-Weighted Scalar	质量加权标量
+Mass-Weighted Average	质量加权平均值
+Weighted Average	加权平均值
+Scalar Flow Rate	标量通量
+Mass Flow Rate	质量流量
+Mass-Weighted Flow Rate	质量加权流量
+Mass Flow-Weighted Average	质量流量加权平均值
+Forces and Moments	力和力矩
+Vector Dotted with Unit Normal	矢量与单位法向量的点积
+Vector Average	矢量平均值
+Vector Dotted with Unit Tangential	矢量与单位切向量的点积
+Set Origin	设置原点
+Scalar Variable	标量变量
+X Component	X 分量
+Y Component	Y 分量
+Z Component	Z 分量
+Over	积分范围
+I Planes	I 平面
+J Planes	J 平面
+K Planes	K 平面
+I Lines	I 线
+J Lines	J 线
+K Lines	K 线
+I-Index Range	I 索引范围
+J-Index Range	J 索引范围
+K-Index Range	K 索引范围
+Use Absolute Values of Volume	使用体积的绝对值
+Exclude Blanked Regions	排除屏蔽区域
+Show Tabulated Results	以表格显示结果
+Plot Results As	结果绘图方式
+Integrate By	积分分组依据
+Time Strands	时间链
+Turbulence	湍流
+Kinetic Energy	动能
+Dissipation Rate	耗散率
+Turbulent Frequency	湍流频率
+Turbulent Kinematic Viscosity	湍流运动黏度
+Turbulent Dynamic Viscosity	湍流动力黏度
+Function	函数
+Particle Paths and Streaklines	粒子轨迹与脉线
+Particle Paths	粒子轨迹
+Streaklines	脉线
+Integration Time Step	积分时间步长
+Max # Steps	最大步数
+Release	释放
+Particles Per	粒子数／
+Solution Time Level	求解时间层
+Unit Solution Time	单位求解时间
+Particles Have Mass	粒子具有质量
+Mass Options	质量设置
+Create Single Ordered Zone From Particle Paths	将粒子轨迹合并为一个有序区域
+Store Particle Velocity, Temperature, and Mass	保存粒子速度、温度和质量
+Store Interpolated Solution Variables	保存插值后的求解变量
+Animate Streaklines	脉线动画
+On Screen	在屏幕上显示
+to AVI File	导出为 AVI 文件
+to Flash (FLV) File	导出为 Flash (FLV) 文件
+to Flash (SWF) File	导出为 Flash (SWF) 文件
+to MPEG-4 File	导出为 MPEG-4 文件
+to RM File	导出为 RM 文件
+to WMV File	导出为 WMV 文件
+Include Zone Animation	包含区域动画
+Delete All Particle Paths and Streaklines	删除全部粒子轨迹和脉线
+Error analysis requires 3 solution zones. The current data set has only 1 zone(s)	误差分析需要 3 个解区域。当前数据集只有 1 个区域
+Vortex Core Extraction Method	涡核提取方法
+Feature	流动特征
+Shock Surfaces	激波面
+Vortex Cores	涡核
+Separation/Attachment Lines	分离线／附着线
+Velocity Gradient Eigenmodes	速度梯度特征模态
+Vorticity Vector	涡量矢量
+Exclude Blanked Regions from Ordered Zones	排除有序区域中的屏蔽部分
+Data Name	数据名称
+Data Spreadsheet	数据表格
+Alter in all shared zones	同步修改所有共享区域
+Plane	平面
+Index	索引
+Enter coordinates	输入坐标
+Probe within volume	在体内探测
+Position	位置
+Edit Auxiliary Data	编辑辅助数据
+Line Maps	曲线映射
+Active Page	当前页面
+Everything	所有内容
+Scatter Size/Font	散点大小与字体
+Recalculate Size	重新计算大小
+Cm/magnitude	厘米／模值
+Grid units/magnitude	网格单位／模值
+Scatter-size variable	散点大小变量
+Size multiplier	大小倍数
+ASCII symbol font	ASCII 符号字体
+Show Scatter Legend	显示散点图例
+Show Zone Names	显示区域名称
+Fill	填充
+Box color	边框颜色
+Boundary	边界
+First Order	一阶
+Second Order	二阶
+Coefficient	系数
+Number of passes	迭代次数
+Zones to rotate	待旋转区域
+Rotation angle	旋转角度
+The angle to rotate zone(s) by	区域的旋转角度
+Ending time	结束时间
+Time step skip	时间步间隔
+Starting time	起始时间
+Show zones at or before solution time	显示当前或最近先前时刻的区域
+<html>For each strand at a given solution time, the zones shown are those that are at the solution time, within a tolerance. Except for the very last time step, if no zones exist at the given solution time, zones shown are those from the first prior solution time showing zones.</html>	<html>逐条时间链显示容差范围内与当前求解时间对应的区域。若没有对应区域，则显示最近一个有区域的先前时刻，最后一个时间步除外。</html>
+Show zones only at solution time	仅显示当前求解时刻的区域
+<html>For each strand at a given solution time, the zones shown are those that are at the solution time, within a tolerance.</html>	<html>每条时间链仅显示与当前求解时间之差在容差内的区域。</html>
+For strands with no zones at the current solution time	当前求解时刻没有区域的时间链
+Linear Interpolation	线性插值
+Destination zone	目标区域
+Do not change	保持不变
+Outside points	范围外的点
+Inverse-Distance Interpolation	反距离插值
+Minimum distance	最小距离
+Point selection	选点方式
+Nearest N	最近的 N 个点
+Octant	八分体
+Zero value	零值
+Quadratic	二次
+Drift	漂移项
+Data Specifications	数据设置
+Multiple Zones Per Time Step	每个时间步有多个区域
+Time Step	时间步
+Strand	时间链
+Assign Strands	分配时间链
+Assign Solution Time	指定求解时间
+Single Value	单一值
+Constant Delta	固定增量
+Zones to Edit	待编辑区域
+Zones Per Group	每组区域数
+Zones Grouped By	区域分组依据
+multiple	多个
+Initial	初始值
+Sort Zone List	对区域列表排序
+Tensor Tools	张量工具
+Symmetric Matrix Component (Variables)	对称矩阵分量（变量）
+Sort by Eigenvalue	按特征值排序
+Save Eigenvectors	保存特征向量
+Port	端口
+Listen to localhost only	仅监听本机
+Accept connections	接受连接
+Append the current Tecplot view as a key frame to the end of the list	将当前视图作为关键帧追加到列表末尾
+To File	输出到文件
+Destination	输出位置
+Animate All	播放全部
+Animate through the list of all key frames	依次播放列表中的所有关键帧
+Delete all key frame views from the list	删除列表中的所有关键帧视图
+Apply the selected key frame as the view in Tecplot	将选中的关键帧应用到当前视图
+Delete the selected key frame	删除选中的关键帧
+Animate Selected	播放所选段
+Animate between the selected and next key frames	播放选中关键帧到下一关键帧之间的动画
+Update	更新
+Update the selected key frame with the current view in Tecplot	用当前视图更新选中的关键帧
+View Name	视图名称
+Enter the name of the selected view	输入所选视图的名称
+Frame Count	帧数
+Enter the number of frames between the selected and next key frame views	输入当前关键帧到下一关键帧之间的帧数
+Add the current Tecplot view as a key frame below the selected item(s) in the list	将当前视图作为关键帧插入所选项下方
+Error Analysis	误差分析
+Accuracy Calculation Settings	精度计算设置
+Solution Zones	解区域
+Maximum Accuracy	最高精度
+Use Data Set Variable	使用数据集变量
+Plot Accuracy at All Grid Nodes	绘制所有网格节点的精度
+Plot Overall Accuracy (Log-Log)	绘制整体精度（双对数）
+Calculate Accuracy	计算精度
+Extrapolate Solution	外推解
+Change Format	更改格式
+Width.Precision	宽度.精度
+Select All Variables	全选变量
+Best	自动
+Density	密度
+Apply geometry and boundaries settings?	是否应用几何与边界设置？
+Apply changes?	是否应用更改？
+Select a Variable	选择变量
+Particle Mass Options	粒子质量设置
+Particle Density	粒子密度
+Particle Diameter	粒子直径
+Formatting	格式设置
+Start Time	起始时间
+End Time	结束时间
+Start Zone	起始区域
+End Zone	结束区域
+Zone Skip	区域间隔
+Animate Zones	区域动画
+Animate Time	时间动画
+Start Strand	起始时间链
+End Strand	结束时间链
+Discrete Fourier Transform	离散傅里叶变换
+Independent Variable	自变量
+Dependent Variables	因变量
+Window Function	窗函数
+Frequency	频率
+Amplitude	振幅
+Phase	相位
+Sampling Rate	采样率
+Extract Contour Lines	提取等值线
+Extract Streamtraces	提取流线
+One Zone per Contour Level	每个等值级别一个区域
+One Zone per Line	每条线一个区域
+Calculated Variables	计算变量
+New Variable Location	新变量位置
+Compressible	可压缩
+New Boundary	新建边界
+Boundary Conditions	边界条件
+Boundary Condition	边界条件
+Inlet	入口
+Outlet	出口
+More Options	更多选项
+Use Current	使用当前值
+Change Variable	更改变量
+Use Default	使用默认值
+Show Advanced Options	显示高级选项
+Please select a variable	请选择一个变量
+Include Header	包含表头
+Statistics	统计信息
+Maximum Memory Usage	最大内存用量
+Version	版本
+Add-on Name	插件名称
+Registered Add-Ons	已注册的插件
+Symbol Font	符号字体
+Line Legend	曲线图例
+Untitled	未命名
+Mappings	映射
+Fit to Full Size	适应完整尺寸
+Nice Fit to Full Size	自动调整至完整尺寸
+Make Current View Nice	优化当前视图
+Plot placement	图形位置
+Replace variables	替换变量
+In corner of source frame	放在源图帧角落
+Tile with existing frames	与现有图帧平铺
+Source zones	源区域
+Triangular	三角窗
+Hann	汉宁窗
+Hamming	海明窗
+Replace zones	替换区域
+Include conjugates	包含共轭项
+Transform	变换
+Show Lines	显示线条
+Curve Type	曲线类型
+Dependent Variable	因变量
+Curve Points	曲线点数
+Curve Setting	曲线设置
+Show Symbols	显示符号
+Symbol Spacing	符号间距
+Show Error Bars	显示误差棒
+Error Bar Variable	误差变量
+Error Bar Type	误差类型
+Error Bar Spacing	误差间距
+Error Bar Color	误差颜色
+Error Bar Size	误差大小
+Show Bars	显示柱形
+Bar Direction	柱形方向
+Bar Size	柱形大小
+Varying Index	可变索引
+Line segment	线段
+Draw all	全部绘制
+<Undef>	<未定义>
+N/A	不适用
+Step by Number	按编号步进
+Step by Time	按时间步进
+Starting zone	起始区域
+Ending zone	结束区域
+Animation mode	动画模式
+Current zone	当前区域
+Go to Zone	跳至区域
+Deform Plots by Factor	变形倍数
+Animate Plot	绘图动画
+Animate Deformation	变形动画
+Derive Variables	推导变量
+Derive	推导
+Von Mises Stress/Strain	冯·米塞斯应力／应变
+Principal Stresses/Strains	主应力／主应变
+Vector Magnitude	矢量模
+From	来源
+Add to Data Set	添加到数据集
+Slice at the current solution time	在当前求解时刻切片
+Slice at all solution times	在全部求解时刻切片
+XY-Axis Position	XY 轴位置
+Y1-axis value	Y1 轴值
+Line Segments	线段
+Curve Settings	曲线设置
+Open in New Frame	在新图帧中打开
+Map Style	映射样式
+Akima Spline	Akima 样条
+Always	始终
+Never	从不
+By dependent variable	按因变量
+By independent variable	按自变量
+Exponential fit	指数拟合
+General Curve Fit	通用曲线拟合
+Linear fit	线性拟合
+Polynomial fit	多项式拟合
+Power fit	幂函数拟合
+Parametric spline	参数样条
+Spline	样条
+Stineman Interpolation	Stineman 插值
+Enter distance	输入距离
+Enter index	输入索引
+Horizontal (x=f(y))	水平 (x=f(y))
+Vertical (y=f(x))	垂直 (y=f(x))
+I-Varying	沿 I 变化
+J-Varying	沿 J 变化
+K-Varying	沿 K 变化
+Distance	距离
+Settings	设置
+Curve fit	曲线拟合
+Fit Order	拟合阶数
+Curve Fit Settings	曲线拟合设置
+Fit Range	拟合范围
+First Point	第一个点
+Last Point	最后一个点
+Min X	最小 X
+Max X	最大 X
+Display Name	显示名称
+Select Zones	选择区域
+Zone Animation Details	区域动画设置
+Line Legend Details	曲线图例设置
+Show Line Legend	显示曲线图例
+Symbol Font Details	符号字体设置
+Select Font	选择字体
+Legend Text	图例文字
+Time Step Size	时间步长
+Zone Animation	区域动画
+Use Strand ID	使用时间链编号
+Weighting	加权
+Weights	权重
+By Number	按编号
+By Time	按时间
+Assign Variables	分配变量
+Streamtrace Extraction	流线提取
+All Streamtraces	所有流线
+One Zone per Streamtrace	每条流线一个区域
+Active Contour Group	当前等值组
+To Separate Zones	分别提取到独立区域
+Contour Line Extraction	等值线提取
+Line Plot	曲线图
+File Extension	文件扩展名
+Start Recording	开始录制
+Stop Recording	停止录制
+Macro File	宏文件
+Continue	继续
+Script	脚本
+Connection Settings	连接设置
+Up	向上
+Down	向下
+Show Mapping Names	显示映射名
+Animate Time Concurrently	同步推进求解时间
+Time Animation Options	时间动画选项
+Animate Streamtraces Concurrently	同步播放流线动画
+Fade In	淡入
+Fade Out	淡出
+Open Animation File	打开动画文件
+Save Animation File	保存动画文件
+Save Animation File As	动画文件另存为
+Open a saved key frame animation file	打开已保存的关键帧动画文件
+Save the key frame animation state to a file	将关键帧动画设置保存到文件
+Enable this option to animate time during the key frame animation	播放关键帧动画时同步推进求解时间
+Enable this option to animate streamtrace markers during the key frame animation	播放关键帧动画时同步移动流线标记
+Concurrent time animation will be disabled	将关闭同步时间动画
+Concurrent streamtrace animation will be disabled	将关闭同步流线动画
+No Key Frames established	尚未添加关键帧
+No items available	暂无可用项
+Animation Operation	动画方式
+As Captured	按记录时刻
+Selected	所选项
+Num Cycles	循环次数
+Screen	屏幕
+Movie	视频
+Raster Metafile	光栅元文件
+The current frame must be in 3D Cartesian mode	当前图帧必须使用三维直角坐标模式
+Keyframe animation is only allowed with 3D plots	仅三维图支持关键帧动画
+Selected items must be a continuous range	请连续选择相邻的关键帧
+The view name must be at least one character	视图名称不能为空
+At least two keyFrame views must be established to perform an animation	播放动画前请至少添加两个关键帧视图
+Animating	正在播放动画
+Animation canceled	动画已取消
+Creating interpolated views	正在生成插值视图
+Try reducing the number of total frames in the animation	请尝试减少动画总帧数
+Press [Esc] or click [Stop] to cancel	按 Esc 键或单击“停止”取消
+Unable to start animation export	无法开始导出动画
+Unable to start animation export. Another export is already in progress	已有导出任务正在进行，无法同时导出动画
+The requested item does not exist in the model	列表中不存在所请求的项目
+File created with a newer version of the Key Frame add-on	此文件由更高版本的关键帧插件创建
+Invalid file header	文件头无效
+Error during file read	读取文件时出错
+Unable to open file for reading	无法打开文件进行读取
+Unable to open file for writing	无法打开文件进行写入
+Missing end marker for Settings section	设置段缺少结束标记
+Missing end marker for KeyFrameView section	关键帧视图段缺少结束标记
+Value must be an integer greater than 1	请输入大于 1 的整数
+View name must be surrounded in quotation marks	请用引号括起视图名称
+Unable to read width value	无法读取宽度
+Unable to read view name	无法读取视图名称
+Invalid frameCount value	帧数无效
+Unable to read solution time value	无法读取求解时间
+Video Formats	视频格式
+Sequence of Images	图像序列
+lower quality	较低画质
+better quality	较高画质
+Export Animation Options	动画导出选项
+Start animation	开始动画
+Failed to animate	动画播放失败
+Pick  Change	选择并修改
+X axis	X 轴
+Y axis	Y 轴
+Value Location	数值位置
+Select variable(s) to delete	选择要删除的变量
+Select variable(s) to load	选择要加载的变量
+Triangle keep factor	三角形保留系数
+Use boundary zones	使用边界区域
+Include boundary points	包含边界点
+Boundary zones	边界区域
+Triangulate	三角剖分
+Create a separate zone for each contour level	为每个等值级别单独创建区域
+Number of points to extract	提取点数
+Extract only points that define geometry	仅提取定义几何形状的点
+Extract regular points along geometry	沿几何对象等距提取点
+3 Points	三点定义
+Use even vector spacing	均匀排列矢量
+Fraction of length	长度比例
+Reset Length	重置长度
+Reset Spacing	重置间距
+Show reference vector	显示参考矢量
+Magnitude	模值
+Reset Magnitude	重置模值
+Show reference vector label	显示参考矢量标签
+Group size	组大小
+Advanced options	高级选项
+Add to List	添加到列表
+Data override	替换数据源
+Additional files	附加文件
+Look in	查找位置
+Open using Advanced Options	用高级选项打开
+Insert "Graphics Off"	插入“关闭绘图”命令
+Insert "Pause"	插入“暂停”命令
+Insert Raw Command	插入原始命令
+Insert "Graphics On"	插入“开启绘图”命令
+Add Selected	添加所选项
+Alias file	别名文件
+Combine	合并
+Add All	全部添加
+Uncombine	取消合并
+Variables to load	待加载变量
+Available variables	可用变量
+Use relative paths	使用相对路径
+Include preview image	包含预览图
+Data Set Changed	数据集已更改
+Write Data Set	写出数据集
+Error while writing data set	写出数据集时出错
+Error saving layout	保存布局时出错
+Replace data in active frame and reset style	替换当前图帧数据并重置样式
+Replace data in active frame and retain style	替换当前图帧数据并保留样式
+Replace data in all shared frames and retain style	替换所有共享图帧的数据并保留样式
+Append data to all shared frames	向所有共享图帧追加数据
+Append data to active frame	向当前图帧追加数据
+Variable Aliases	变量别名
+Variable Load and Combine	加载与合并变量
+Linked Data	链接数据
+Packaged Data	打包数据
+Polynomial order	多项式阶数
+Use only points within range	仅使用范围内的点
+Use weighting variable	使用权重变量
+Weighting variable	权重变量
+Clamp the spline	约束样条端点导数
+Derivative at start	起点导数
+Derivative at end	终点导数
+Starting map	起始映射
+Current map	当前映射
+Ending map	结束映射
+Go to Map	跳至映射
+Map skip	映射间隔
+Mapping name	映射名称
+Minimum cannot be greater than maximum	最小值不能大于最大值
+Polynomial Curve Fit	多项式曲线拟合
+Exponential Fit Settings	指数拟合设置
+Power Fit Settings	幂函数拟合设置
+Spline Settings	样条设置
+Parametric Spline Settings	参数样条设置
+Horizontal axis	水平轴
+Vertical axis	竖直轴
+Static 1	固定值 1
+Static 2	固定值 2
+Number of sides	边数
+Preserve aspect ratio	保持宽高比
+Filter	筛选
+Fill with color	颜色填充
+Draw order	绘制顺序
+Clipping	裁剪
+Show in all frames with the same data	在使用相同数据的所有图帧中显示
+Macro function	宏函数
+Z Position	Z 位置
+Image filter	图像滤镜
+Accept	接受
+Load Macro	加载宏
+StepInto	单步进入
+StepOut	单步跳出
+Watch Variable	监视变量
+Delete Selected Breakpoints	删除所选断点
+Enter character to use as a symbol	输入用作符号的字符
+Math	数学符号
+Greek	希腊字母
+Begin	起始
+Enter your input string	请输入字符串
+Anchor Alignment	锚点对齐
+Suggested Loaders	推荐加载器
+Other Available Loaders	其他可用加载器
+Choose Loader	选择加载器
+Please choose which loader you would like to use	请选择要使用的加载器
+Select Zone	选择区域
+Before data	数据之前
+After data	数据之后
+No macro function selected	未选择宏函数
+Invalid macro function name	宏函数名称无效
+Reset to data center	重置到数据中心
+Reset to center of view	重置到视图中心
+I skip	I 间隔
+J skip	J 间隔
+K skip	K 间隔
+Show selected only	仅显示所选项
+Rename line map	重命名曲线映射
+Enter Index Skipping	输入索引间隔
+By specific variable	按指定变量
+Choose the variable	选择变量
+Using all points	使用全部点
+Not using weighting variable	不使用权重变量
+Not clamped	未约束
+Select the error bar variable	选择误差棒变量
+Dependent variable number	因变量编号
+Independent variable name	自变量名称
+Dependent variable name	因变量名称
+X-Axis number	X 轴编号
+Y-Axis number	Y 轴编号
+Independent variable number	自变量编号
+Select Zone(s) to Delete	选择要删除的区域
+Show R-Axis	显示径向轴
+Show Theta-Axis	显示方位角轴
+Show names	显示名称
+Map or zone	映射或区域
+Text Box	文本框
+Generate LaTeX	生成 LaTeX
+Generated face neighbor information	已生成的面邻接信息
+Block	块
+Associate layout with newly saved data file	将布局与新保存的数据文件关联
+Geometries	几何对象
+Field data	场数据
+Data sharing linkage (if possible)	保留数据共享关系（如可行）
+What's This?	这是什么？
+What's This	这是什么
+Enter the value for the line pattern length	请输入线型长度
+Enter the value for the line thickness	请输入线宽
+Enter the size of scatter symbols in frame units	请输入散点符号大小（图帧单位）
+Enter the surface translucency percentage	请输入表面半透明度百分比
+Enter the I-Index skipping	请输入 I 索引间隔
+Enter the J-Index skipping	请输入 J 索引间隔
+Enter the K-Index skipping	请输入 K 索引间隔
+Enter the distance in frame units	请输入距离（图帧单位）
+Enter the number of points used to draw the curve	请输入绘制曲线所用的点数
+Enter the size of symbols in frame units	请输入符号大小（图帧单位）
+Enter the size of error bars in frame units	请输入误差棒大小（图帧单位）
+Enter the width of the bars in frame units	请输入柱宽（图帧单位）
+Macro Recorder	宏录制器
+Enter Text	输入文字
+Invalid value	数值无效
+No contour levels are defined	尚未设置等值级别
+Selected character cannot be empty	所选字符不能为空
+Prompt for text string	提示输入文字
+Invalid macro command string	宏命令字符串无效
+Unknown macro command	未知宏命令
+Reason	原因
+Time Animation	时间动画
+Streamtrace Animation	流线动画
+Invalid input. Input must be a number	输入无效，请输入数字
+(est)	（估计值）
+Go to start. Hot Key: Alt+, (Alt + comma key)	转到起点（Alt + 逗号）
+Step backward. Hot Key: Alt+- (Alt + minus key)	后退一步（Alt + 减号）
+Play. Hot Key: Alt+p	播放（Alt + P）
+Step forward. Hot Key: Alt++ (Alt and plus key)	前进一步（Alt + 加号）
+Go to end. Hot Key: Alt+. (Alt + period key)	转到终点（Alt + 句点）
+Mirror zone creation successful	已创建镜像区域
+No source zones were specified	未指定源区域
+Not Loaded	未加载
+Variable deletion successful	已删除变量
+No variables are selected	未选择变量
+Delete Variable	删除变量
+Duplicate zone(s) created	已创建区域副本
+No zones are selected	未选择区域
+Var Range -- Referenced Zones	引用区域的变量范围
+Short Integer	短整型
+Long Integer	长整型
+Faces	面数
+Pts	点数
+Elem	单元数
+FE - Tetra	有限元四面体
+FE - Brick	有限元六面体
+FE - Triangle	有限元三角形
+FE - Quad	有限元四边形
+FE - Polyhedron	有限元多面体
+FE - Mixed	混合有限元
+FE - Polygon	有限元多边形
+Insufficient resources to perform Fourier transform	可用资源不足，无法执行傅里叶变换
+Inverse distance interpolation successful	反距离插值完成
+Kriging interpolation successful	克里金插值完成
+Source zone is the same as destination zone	源区域与目标区域相同
+No variables were specified	未指定变量
+Linear interpolation successful	线性插值完成
+Linear interpolation error	线性插值出错
+Load Variable	加载变量
+Smoothing was successful	平滑处理完成
+No visible zone style	没有可见的区域样式
+Do you want to continue?	是否继续？
+Import Color Map	导入色表
+Export Color Map	导出色表
+Color Map Name	色表名称
+Color map name is already used. Please use a different name	该色表名称已被使用，请更换名称
+Specifies content of legend header	设置图例标题内容
+Font style controls are not available when header is not shown	隐藏标题后无法设置其字体样式
+Number of levels must be greater than zero	等值级别数必须大于零
+Delta must be greater than zero	增量必须大于零
+Minimum level must be greater than zero	最低级别必须大于零
+Approximate number of levels must be greater than zero	近似级别数必须大于零
+Contour lines extraction successful	等值线提取完成
+For each contour level do the following	对每个等值级别执行以下操作
+Iso-Surface extraction successful	等值面提取完成
+Extract Data Points	提取数据点
+Resulting zone is an I-ordered zone	生成沿 I 方向排列的有序区域
+Resulting zone is a FE line segment	生成有限元线段区域
+Streamtrace extraction successful	流线提取完成
+Concatenate common streamtraces into one zone	将相接的流线合并为一个区域
+Continue extracting?	是否继续提取？
+No value entered	尚未输入数值
+Uniform (%)	统一长度（%）
+Relative (grid units/magnitude)	相对长度（网格单位／模值）
+Relative (cm/magnitude)	相对长度（厘米／模值）
+Vector length	矢量长度
+Approximate spacing between vectors (grid units)	矢量近似间距（网格单位）
+Size arrowhead by	箭头大小依据
+Frame units (%)	图帧单位（%）
+Frame position (%)	图帧位置（%）
+Reference Vector	参考矢量
+Group Step by Number	按组编号步进
+(Select to use)	（选中启用）
+Allows to specify alternate data files for a layout	为布局指定替代数据文件
+Must have equal numbers of selections in both lists	两个列表中选中的项目数量必须相同
+Animate Mappings	映射动画
+Create Mappings	创建映射
+X-Axis variable versus Y-Axis variable for one zone	单个区域的 X 轴变量与 Y 轴变量配对
+X-Axis variable versus all other variables	X 轴变量与其他所有变量配对
+Y-Axis variable versus all other variables	Y 轴变量与其他所有变量配对
+X-Axis variable versus Y-Axis variable for all linear zones	所有一维区域的 X 轴变量与 Y 轴变量配对
+Confirm selected zone?	确认所选区域？
+Geometry Details	几何对象设置
+Not allowed to set draw order for 3D polylines	三维折线不支持设置绘制顺序
+Specify the draw order relative to the data	设置相对于数据的绘制顺序
+Fast (textures)	快速（纹理）
+Attachment	关联对象
+Draw an arrowhead at the first point placed	在起点绘制箭头
+Draw an arrowhead at the last point placed	在终点绘制箭头
+Arrowhead style	箭头样式
+Size and position	大小与位置
+X coordinate of the geometry	几何对象的 X 坐标
+Y coordinate of the geometry	几何对象的 Y 坐标
+Resolution	分辨率
+Filter used when resizing the image to fit on the screen	图像缩放至屏幕尺寸时使用的滤镜
+File details	文件信息
+Geometry line pattern	几何对象线型
+Geometry line color	几何对象线色
+Geometry fill color	几何对象填充色
+Attach to zone/map	关联区域或映射
+Misc details	其他设置
+Adjusts the Z position of the image in the 3D coordinate space	调整图像在三维坐标系中的 Z 位置
+Only available in 3D Cartesian plot types	仅适用于三维直角坐标图
+Outline box	边框
+Fill box	填充框
+Continue (F5)	继续 (F5)
+Macro Debugger	宏调试器
+Load a macro file	加载宏文件
+Step into (F10)	单步进入 (F10)
+Step over (F11)	单步跳过 (F11)
+Reset (Ctrl+Shift+F5)	重置 (Ctrl+Shift+F5)
+Step out (Shift+F11)	单步跳出 (Shift+F11)
+Stop playback	停止播放
+Expanded view of current macro command	展开显示当前宏命令
+Watch Variables	监视变量
+Remove selected variables from watch list	从监视列表移除所选变量
+Call Stack	调用堆栈
+Open Macro	打开宏
+Macro Source	宏源代码
+Click to Add/Delete Breakpoints	单击添加或删除断点
+Choose the variables to assign to the R, G, and B channels	请选择分配给 R、G、B 通道的变量
+Linemap Delete	删除曲线映射
+Line Pattern Length [%]	线型长度 [%]
+Line Thickness [%]	线宽 [%]
+Size [%]	大小 [%]
+Distance [%]	距离 [%]
+No match	无匹配项
+Empty regular expression	正则表达式为空
+Premature end of regular expression	正则表达式提前结束
+Circular zone created	已创建圆形区域
+Zone deletion successful	区域删除成功
+Delete Zone	删除区域
+Rake Start Position	流线耙起点位置
+Streamtrace position is outside of data field	流线位置超出数据范围
+X Value	X 值
+Theta Value	方位角值
+R Value	半径值
+Specific Angle	指定角度
+Top of Grid Area	网格区顶部
+Right of Grid Area	网格区右侧
+Bottom of Grid Area	网格区底部
+Left of Grid Area	网格区左侧
+Show viewport border	显示视口边框
+Reset to entire circle	重置为整圆
+Theta Mode: Radians	方位角单位为弧度
+Theta Mode: Arbitrary	自定义方位角单位
+Fit to Var Min/Max	适应变量极值范围
+X1 to Y1 Ratio	X1 与 Y1 比例
+Select Contour Variables	选择等值线变量
+Rectangular zone created	已创建矩形区域
+Save Equation File	保存方程文件
+Load Equation File	加载方程文件
+No equation entered	尚未输入方程
+Data alteration successful	数据修改完成
+flooded contours	等值填色
+light-source shaded cell flooding	按光源明暗填充单元
+Dimensions (Units)	尺寸（单位）
+Dimensions (cm)	尺寸（厘米）
+Dimensions (points)	尺寸（磅）
+Minimum and maximum values must be between 0 and 100	最小值和最大值必须在 0 到 100 之间
+Print Render Options	打印渲染选项
+Face Plane	面所在平面
+Face Indices	面索引
+Current Face	当前面
+Num Faces	面数
+Total Faces	面总数
+Node Num	节点编号
+Element Num	单元编号
+Select axis to probe	选择探测轴
+Probe position is outside of the data	探测位置超出数据范围
+Frame Units	图帧单位
+Text Details	文字设置
+Layout association	关联布局
+Details to save	保存内容
+1 Specified Value	指定 1 个值
+2 Specified Values	指定 2 个值
+3 Specified Values	指定 3 个值
+Data Labels	数据标签
+By distance (%)	按距离（%）
+By index	按索引
+Show dependent variable value	显示因变量值
+Show X,Y value pair	显示 X、Y 值对
+Color text by zone/map	按区域或映射为文字着色
+Show Theta,R value pair	显示方位角与半径值对
+Label Points	标记数据点
+Color text by map	按映射为文字着色
+Size By	大小依据
+Frame %	图帧百分比
+Axis %	轴长百分比
+Print Setup	打印设置
+Send Output to File	输出至文件
+Render Options	渲染选项
+Print to File	打印到文件
+Specify Number Format	指定数字格式
+Range Best Float	按范围自动选用浮点格式
+Custom set	自定义集
+SuperScript	上标
+Show decimal on whole numbers	整数也显示小数点
+Remove leading zeros	移除前导零
+Show sign on negative numbers	负数显示符号
+Prefix	前缀
+Suffix	后缀
+Use same prefix/suffix for zero values	零值使用相同的前后缀
+Use same prefix/suffix for negative values	负数使用相同的前后缀
+Negative number	负数
+Key	键
+year (00-99)	年份（00–99）
+year (1800-9999)	年份（1800–9999）
+month (01-12)	月份（01–12）
+month name (Jan-Dec)	月份名称（1 月至 12 月）
+day (01-31)	日期（01–31）
+day name (Sun-Sat)	星期（周日至周六）
+hours (00-23)	小时（00–23）
+minutes (00-59)	分钟（00–59）
+seconds (00-59)	秒（00–59）
+hundreths of a second	百分之一秒
+On-line Help not available for this dialog	此窗口没有在线帮助
+Akima Spline Settings	Akima 样条设置
+No settings available	没有可用设置
+Curve Fit Function Specification	指定曲线拟合函数
+Number of Coefficients	系数个数
+Normalize x	归一化 x
+Normalize y	归一化 y
+Abbreviated Settings	简要设置
+Use Independent Variable Range	使用自变量范围
+Go	运行
+Breakpoints	断点
+Runtime environment	运行环境
+Copy Info	复制信息
+Step up	增加一步
+Step down	减少一步
+Add Auxiliary Data	添加辅助数据
+Location	位置
+Sorting Options	排序选项
+Secondary Sorting Criteria	次要排序条件
+Primary Sorting Criteria	主要排序条件
+Ascending	升序
+Descending	降序
+Override Layout Data	替换布局数据
+Data can only be replaced with data of the same format	仅可用相同格式的数据替换
+Data load operations	数据加载操作
+Data to load	待加载数据
+Replace Data	替换数据
+Activate	激活
+Bring forward	上移一层
+Send backward	下移一层
+Points from polyline	从折线提取点
+Discrete Points	离散点
+Curve details	曲线设置
+Assign XY	分配 XY 变量
+2D Triangulation	二维三角剖分
+Are you sure you want to delete the frame?	确定要删除此图帧吗？
+The current dataset will be replaced. Continue?	将替换当前数据集。是否继续？
+Load File(s)	加载文件
+Save changes to layout before clearing?	清空前是否保存布局更改？
+Loader	加载器
+All Supported Files	所有支持的文件
+Enable volume zones to animate iso-surfaces	请启用体区域以播放等值面动画
+Enable slices animation	启用切片动画
+Enable stream trace animation	启用流线动画
+The dataset must have more than one mapping	数据集必须包含多个映射
+Copy Maps	复制映射
+Error variable	误差变量
+Filter variables	筛选变量
+Bar color	柱形颜色
+Skipping	间隔
+I-Skip	I 间隔
+File of Type	文件类型
+No data set is available	没有可用的数据集
+XY Map Attachment	关联 XY 映射
+Select Zone Attachment	选择关联区域
+Select XY Map Attachment	选择关联的 XY 映射
+Enter Text Box Margin	设置文本框边距
+Enter the new text box margin	输入新的文本框边距
+Enter Text Line Spacing	设置文字行距
+Enter the new text line spacing	输入新的文字行距
+Attachment Selection	选择关联对象
+Select Attachment	选择关联对象
+Strand Editor	时间链编辑器
+Base ID	起始编号
+Link Solution Time	联动求解时间
+Time Series Plot	时间序列图
+Time Series Plot Zone	时间序列图区域
+Extracting Data Over Time	按时间提取数据
+Deactivate	停用
+CFD Analyzer	流体分析器
+Estimated Error	估计误差
+Extrapolated Solution	外推解
+Detailed Accuracy	详细精度
+Overall Accuracy	总体精度
+There is no data set in the active frame	当前图帧中没有数据集
+Statistics Output	统计输出
+Write Output to File	将结果写入文件
+Compute Over	计算范围
+Active Zones / Maps	活动区域或映射
+Floating Point	浮点数
+Scientific Notation	科学计数法
+Chi Squared	卡方
+Geometric Mean	几何平均值
+Average Deviation	平均偏差
+Bad Value	无效值
+No statistics have been picked	尚未选择统计量
+No data set in active frame	当前图帧中没有数据集
+No active X-Y map	没有活动的 XY 映射
+Please switch to a plot type that displays data	请切换到可显示数据的绘图类型
+Base Path	基础路径
+No data set available in current frame	当前图帧没有可用数据集
+Pick and Change	选择并修改
+Sync C1 contours	同步 C1 等值线
+Undo last alter	撤销上次修改
+Choose variable to pick and alter	选择要修改的变量
+Pick an individual point or cell	选择单个点或单元
+Undo all pick blanks	撤销所有选择屏蔽
+Reset all pick blanked elements	重置所有手动屏蔽的单元
+Include Blanking	包含屏蔽
+Activate blanking	启用屏蔽
+Pick individual cells/nodes	选择单个单元或节点
+Define pick area using a rectangle	用矩形定义选择区域
+Define pick area using a circle	用圆形定义选择区域
+Define pick area using a polygon	用多边形定义选择区域
+Define pick area using a cube	用立方体定义选择区域
+Define pick area using a sphere	用球体定义选择区域
+Apply changes	应用更改
+Show surfaces on 3D pick boundary	显示三维选择边界表面
+Apply pick alter changes	应用所选修改
+Orient view to XY plane	转到 XY 平面视图
+Orient view to XZ plane	转到 XZ 平面视图
+Return to original 3D view	返回原三维视图
+Orient view to YZ plane	转到 YZ 平面视图
+Surface only	仅表面
+Tunnel through	贯穿选择
+Applying changes	正在应用更改
+Seed point was not defined	尚未定义种子点
+Must use a 2D geometry	必须使用二维几何对象
+Computing Eigensystem	正在计算特征值和特征向量
+Please select at least one zone to which to apply the settings	请至少选择一个区域以应用设置
+Group size must be an integer greater than or equal to 2	组大小必须是大于或等于 2 的整数
+Solution Time delta must be a positive number	求解时间增量必须为正数
+Applying time strands	正在应用时间链
+Applying solution times	正在应用求解时间
+Smooth (Lanczos2)	平滑（Lanczos2）
+Smooth (Lanczos3)	平滑（Lanczos3）
+Smooth (Triangle)	平滑（Triangle）
+Smooth (Bell)	平滑（Bell）
+Smooth (BSpline)	平滑（BSpline）
+Smooth (Cubic)	平滑（Cubic）
+Smooth (Mitchell)	平滑（Mitchell）
+Smooth (Gaussian)	平滑（Gaussian）
+TIFF Files	TIFF 文件
+SGI Files	SGI 文件
+Sun Raster Files	Sun Raster 文件
+X-Window Files	X-Window 文件
+HP-GL Files	HP-GL 文件
+HP-GL/2 Files	HP-GL/2 文件
+EPS Files	EPS 文件
+WMF Files	WMF 文件
+BMP Files	BMP 文件
+PNG Files	PNG 文件
+AVI Files	AVI 文件
+JPEG Files	JPEG 文件
+Flash Video Files	Flash Video 文件
+MPEG-4 Files	MPEG-4 文件
+WMV Files	WMV 文件
+Z-Minimum, X-Minimum	Z 最小，X 最小
+Z-Minimum, X-Maximum	Z 最小，X 最大
+Z-Maximum, X-Minimum	Z 最大，X 最小
+Z-Maximum, X-Maximum	Z 最大，X 最大
+X-Minimum, Y-Minimum	X 最小，Y 最小
+X-Minimum, Y-Maximum	X 最小，Y 最大
+X-Maximum, Y-Minimum	X 最大，Y 最小
+X-Maximum, Y-Maximum	X 最大，Y 最大
+Select Function	选择计算函数
+Set the Origin for Moment Calculations	设置计算力矩的原点
+Select Gas Constant	选择气体常数
+Select Specific Heat	选择比热容
+Select Viscosity	选择黏度
+Select Conductivity	选择热导率
+Select Gamma	选择比热比
+Select Density	选择密度
+Select the turbulence variables	选择湍流变量
+Choose the convection variables	选择对流变量
+Select scalar variable	选择标量变量
+Select vector variables	选择矢量变量
+Energy	能量
+Dissipation	耗散
+Specify General Coefficients	指定常规系数
+Specify Detailed Coefficients	指定详细系数
+Calculate Particle Temperature	计算粒子温度
+Gravity	重力
+Ballistic Coefficient	弹道系数
+Temperature Time Constant	温度时间常数
+Terminate at Temperature	终止温度
+General Coefficients	常规系数
+Particles Begin with	粒子初速度
+Local Flow Velocity	局部流速
+Zero Velocity	零速度
+Specified Velocity	指定速度
+Detailed Coefficients	详细系数
+Termination Options	终止条件
+Mass	质量
+Specify Drag Coefficient	指定阻力系数
+Calculate Drag Coefficient	计算阻力系数
+Specify Nusselt Number	指定努塞尔数
+Calculate Nusselt Number	计算努塞尔数
+Terminate Particles	终止粒子追踪
+Ablate Particles	粒子烧蚀
+Latent Heat	潜热
+# Zones per Level	每层区域数
+Replace list	替换列表
+Edit Boundary	编辑边界
+Specify Zone, Face, and Index Ranges	指定区域、面和索引范围
+Specify Boundary Zones	指定边界区域
+Zone Numbers	区域编号
+Zone Face	区域面
+Use Selected	使用所选项
+No iso-surfaces were extracted. You must be in 3D and have at least one iso-surface plotted	未提取等值面。请切换到三维图并至少绘制一个等值面
+No streamtraces were extracted. You must be in 2D or 3D and have at least one streamtrace plotted	未提取流线。请在二维图或三维图中至少绘制一条流线
+Save changes to layout before exiting?	退出前是否保存布局更改？
+Select Inverse	反选
+Jacobian	雅可比行列式
+Cell Volume	单元体积
+Stagnation Density	总密度
+Stagnation Pressure	总压
+Pressure Coefficient	压力系数
+Stagnation Pressure Coefficient	总压系数
+Pitot Pressure	皮托管压力
+Pitot Pressure Ratio	皮托管压力比
+Dynamic Pressure	动压
+Stagnation Temperature	总温
+Enthalpy	焓
+Stagnation Enthalpy	总焓
+Internal Energy	内能
+Stagnation Energy per Unit Volume	单位体积总能量
+W Velocity	速度 W
+Velocity Magnitude	速度大小
+Speed of Sound	声速
+Cross Flow Velocity	横向流速
+Equivalent Potential Velocity Ratio	等效势流速度比
+Entropy	熵
+Entropy Measure S1	熵度量 S1
+Vorticity Magnitude	涡量大小
+Q Criterion	Q 判据
+Swirl	旋流
+Velocity Cross Vorticity Magnitude	速度与涡量叉积的模
+Helicity	螺旋度
+Relative Helicity	相对螺旋度
+Filtered Relative Helicity	滤波后的相对螺旋度
+Shock	激波
+Filtered Shock	滤波后的激波
+Pressure Gradient Magnitude	压力梯度模
+Density Gradient Magnitude	密度梯度模
+Shadowgraph	阴影图
+Divergence of Velocity	速度散度
+Sutherland's Law	萨瑟兰定律
+Isentropic Density Ratio	等熵密度比
+Isentropic Pressure Ratio	等熵压力比
+Isentropic Temperature Ratio	等熵温度比
+Velocity (vector)	速度（矢量）
+Vorticity (vector)	涡量（矢量）
+Momentum (vector)	动量（矢量）
+Perturbation Velocity (vector)	扰动速度（矢量）
+Velocity Cross Vorticity (vector)	速度与涡量的叉积（矢量）
+Pressure Gradient (vector)	压力梯度（矢量）
+Density Gradient (vector)	密度梯度（矢量）
+Velocity Gradient (tensor)	速度梯度（张量）
+X Momentum	动量 X 分量
+X Vorticity	涡量 X 分量
+X Density Gradient	密度梯度 X 分量
+Y Momentum	动量 Y 分量
+Y Vorticity	涡量 Y 分量
+Y Density Gradient	密度梯度 Y 分量
+Z Momentum	动量 Z 分量
+Z Vorticity	涡量 Z 分量
+Z Density Gradient	密度梯度 Z 分量
+I Aspect Ratio	I 向长宽比
+(3D) I Aspect Ratio	（三维）I 向长宽比
+I Stretch Ratio	I 向拉伸比
+(3D) I Stretch Ratio	（三维）I 向拉伸比
+I Face Skewness	I 向面倾斜度
+(3D) I Face Skewness	（三维）I 向面倾斜度
+I Orthogonality	I 向正交性
+(3D) I Orthogonality	（三维）I 向正交性
+I Nonplanarity	I 向非平面度
+(3D) I Nonplanarity	（三维）I 向非平面度
+Grid I Unit Normal (vector)	网格 I 方向单位法向量
+J Aspect Ratio	J 向长宽比
+(3D) J Aspect Ratio	（三维）J 向长宽比
+J Stretch Ratio	J 向拉伸比
+(3D) J Stretch Ratio	（三维）J 向拉伸比
+J Face Skewness	J 向面倾斜度
+(3D) J Face Skewness	（三维）J 向面倾斜度
+J Orthogonality	J 向正交性
+(3D) J Orthogonality	（三维）J 向正交性
+J Nonplanarity	J 向非平面度
+(3D) J Nonplanarity	（三维）J 向非平面度
+Grid J Unit Normal (vector)	网格 J 方向单位法向量
+K Aspect Ratio	K 向长宽比
+(3D) K Aspect Ratio	（三维）K 向长宽比
+K Stretch Ratio	K 向拉伸比
+(3D) K Stretch Ratio	（三维）K 向拉伸比
+K Face Skewness	K 向面倾斜度
+(3D) K Face Skewness	（三维）K 向面倾斜度
+K Orthogonality	K 向正交性
+(3D) K Orthogonality	（三维）K 向正交性
+K Nonplanarity	K 向非平面度
+(3D) K Nonplanarity	（三维）K 向非平面度
+Grid K Unit Normal (vector)	网格 K 方向单位法向量
+(3D) Cell Diagonal1 Skewness	（三维）单元对角线 1 倾斜度
+(3D) Cell Diagonal2 Skewness	（三维）单元对角线 2 倾斜度
+IJ Normals Skewness	IJ 法向倾斜度
+(3D) JK Normals Skewness	（三维）JK 法向倾斜度
+(3D) KI Normals Skewness	（三维）KI 法向倾斜度
+(3D) Max Normals Skewness	（三维）法向最大倾斜度
+(3D) Min Orthogonality	（三维）最小正交性
+(3D) Min Nonplanarity	（三维）最小非平面度
+X-Axis variable versus all other variables for one zone	单个区域的 X 轴变量与其他所有变量配对
+Y-Axis variable versus all other variables for one zone	单个区域的 Y 轴变量与其他所有变量配对
+Theta-Axis variable versus R-Axis variable for one zone	单个区域的方位角变量与半径变量配对
+Theta-Axis variable versus all other variables for one zone	单个区域的方位角变量与其他变量配对
+R-Axis variable versus all other variables for one zone	单个区域的半径变量与其他变量配对
+Theta-Axis variable versus R-Axis variable for all linear zones	所有一维区域的方位角变量与半径变量配对
+Theta-Axis	方位角轴
+R-Axis	径向轴
+R-axis value	径向轴值
+Y-axis value	Y 轴值
+X-axis value	X 轴值
+Only applicable in 3D.  In 2D the data is always extracted from points on the surface	仅适用于三维图。二维图始终从表面上的点提取数据
+Upper left corner	左上角
+Lower right corner	右下角
+Worksheet	工作表
+Elements	单元数
+Element Type	单元类型
+Dataset Title	数据集标题
+Variable 1	变量 1
+Variable 2	变量 2
+Variable 3	变量 3
+Auto Assign Strand IDs	自动分配时间链编号
+Add to Existing Strands	添加到已有时间链
+Complement of F	F 的补值
+Cache unloaded data in	未加载数据的缓存位置
+Add to current data set	追加到当前数据集
+Replace data set	替换数据集
+Load Selected Data	加载选定数据
+Load Restart Data	加载续算数据
+Include Particle Data	包含粒子数据
+Specify Additional Options	指定其他选项
+Internal Flow	内流
+External Flow	外流
+Zone Selection	区域选择
+Variable Selection	变量选择
+Variables to Read	待读取变量
+Zones to Load	待加载区域
+Select Files	选择文件
+Data Files	数据文件
+Load on Demand Options	按需加载选项
+Variable Names	变量名称
+Zone Names	区域名称
+Load Selected Zones	加载选定区域
+File List	文件列表
+Add Files	添加文件
+Load All	全部加载
+Time Steps	时间步
+Select Time Steps	选择时间步
+Grid File	网格文件
+Solution File	解文件
+Load Grid	加载网格
+Function File	函数文件
+Grid and Solution Files	网格和解文件
+Save Layout Options	保存布局选项
+Data Type	数据类型
+Byte Order	字节序
+Little Endian	小端序
+Big Endian	大端序
+Use Default Settings	使用默认设置
+Start Recording Macro	开始录制宏
+Last Frame	末帧
+First Frame	首帧
+Open Color Map	打开色表
+Reset Levels	重置级别
+Restore Default	恢复默认设置
+Custom colors	自定义颜色
+Basic colors	基本颜色
+Add to Custom Colors	添加到自定义颜色
+Pick Screen Color	拾取屏幕颜色
+Hue	色相
+Saturation	饱和度
+Alpha channel	透明通道
+HTML	HTML
+Show Details	显示详细信息
+Hide Details	隐藏详细信息
+Reset Zoom	重置缩放
+Show All Variables	显示全部变量
+Variable List	变量列表
+Restore original	恢复原始设置
+Insert Image File	插入图像文件
+Write Macro File	写入宏文件
+Create a circular zone	创建圆形区域
+Create a rectangular zone	创建矩形区域
+Extract a polyline of points	沿折线提取点
+Extract discrete points	提取离散点
+Activate non-linear ordered zones to set IJK Blanking	请启用二维或三维有序区域以设置 IJK 屏蔽
+Activate non-linear ordered zones to animate IJK Blanking	请启用二维或三维有序区域以播放 IJK 屏蔽动画
+Reset the 3D Axes	重置三维坐标轴
+Are you sure you want to reset the 3D axes?	确定要重置三维坐标轴吗？
+Iso-Surface Group	等值面组
+Scatter legend details	散点图例设置
+Contour legend details	等值线图例设置
+Image details	图像设置
+Extract points	提取点
+Show on plot	在图中显示
+Write curve points to file	将曲线点写入文件
+Write curve details to file	将曲线参数写入文件
+Point size	字号
+Choose Initial Plot	选择初始图形
+Choose initial plot style	选择初始绘图样式
+XYplot	XY 图
+Box	边框
+Lines cannot be turned off for geometries	几何对象的线条不能关闭
+Enter value	输入数值
+Border and creases	边界与折痕
+Distance (%)	距离（%）
+Symbol size (%)	符号大小（%）
+Decrease size	减小字号
+Increase size	增大字号
+Text rotation angle	文字旋转角度
+Selects the number of HOE subdivisions	选择高阶单元的细分层数
+This option extracts streamtraces as zones. All new zone  names will be automatically generated.  Continue extracting?	将流线提取为新区域并自动命名。是否继续？
+Integration results	积分结果
+Standard Deviation	标准差
+X Moment	X 轴力矩
+Y Moment	Y 轴力矩
+Z Moment	Z 轴力矩
+X Force	X 方向力
+Y Force	Y 方向力
+Z Force	Z 方向力
+Temporary zone	临时区域
+Please select the 2D or 3D Cartesian plot type	请选择二维或三维直角坐标图
+Integration results not available	没有可用的积分结果
+Averaged Variable	求平均的变量
+Select the weighting variable	选择权重变量
+Select the vector components	选择矢量分量
+Particle Release Frequency	粒子释放频率
+Particle Path	粒子轨迹
+Accuracy Variable	精度变量
+Data Set Variable	数据集变量
+Gravity Constant	重力常数
+Time Constant	时间常数
+Drag Coefficient	阻力系数
+Nusselt Number	努塞尔数
+Select Thermodynamic Variables	选择热力学变量
+Symmetry Value	对称值
+Node Connection Tolerance	节点连接容差
+No zones	没有区域
+Clear Dialog Settings	清空对话框设置
+Use Existing Dialog Settings	沿用对话框设置
+Select Time Strand	选择时间链
+Animation Options	动画选项
+Reset Min/Max	重置最小值和最大值
+Make Text	生成文字
+Moment Calculations	力矩计算
+CFD Analyzer Settings	流体分析器设置
+Please check your settings in the Fluid Properties dialog	请检查流体属性设置
+Integration of 3D finite-element zones must be over cell volumes	三维有限元区域必须按单元体积积分
+Index Range	索引范围
+U, V, and W vector variables must be set	请设置 U、V、W 三个矢量分量
+U and V vector variables must be set	请设置 U、V 两个矢量分量
+Continue and ignore other errors?	是否忽略其他错误并继续？
+Continue?	是否继续？
+Animating streaklines	正在播放脉线动画
+Velocity Gradient	速度梯度
+Pressure must be greater than 0	压力必须大于 0
+Density must be greater than 0	密度必须大于 0
+Temperature must be greater than 0	温度必须大于 0
+Ordered	有序
+Passive	被动
+Loaded	已加载
+Include	包含
+Zebra	斑马纹
+Header	标题
+Limits	范围
+Concatenate	拼接
+Offset	偏移量
+Palette	调色板
+Quality	质量
+Linking	联动
+Pixelated	像素化
+Purple	紫色
+Scale	比例
+Pattern	线型
+Thickness	线宽
+Tangents	切向
+Edges	边缘
+Effect	效果
+Setting	设置
+Success	成功
+Cutoff	截断
+Equation	方程
+Intensity	强度
+Driver	驱动程序
+Item	项目
+Mapping	映射
+Face	面
+Field	场
+Printing	打印
+Copies	份数
+Sidebar	侧边栏
+Fonts	字体
+Assignment	分配
+Pick	选择
+Set as active	设为活动项
+Remove from List	从列表移除
+Map	映射
+Draw	绘制
+Remove Selected Items	移除所选项目
+Add to Selection	添加到选择
+Change Color	更改颜色
+Open Containing Folder	打开所在文件夹
+Frame Properties	图帧属性
+Copy Properties	复制属性
+Paste Properties	粘贴属性
+Select All Maps	选择全部映射
+Open in New Window	在新窗口中打开
+Select Current	选择当前项
+Select Font Style	选择字体样式
+Show Grid Lines	显示网格线
+Default View	默认视图
+Fit to Window	适应窗口
+Windows 64-bit	Windows 64 位
+Show X1-Axis	显示 X1 轴
+Show X2-Axis	显示 X2 轴
+Show X3-Axis	显示 X3 轴
+Show X4-Axis	显示 X4 轴
+Show X5-Axis	显示 X5 轴
+Show Y1-Axis	显示 Y1 轴
+Show Y2-Axis	显示 Y2 轴
+Show Y3-Axis	显示 Y3 轴
+Show Y4-Axis	显示 Y4 轴
+Show Y5-Axis	显示 Y5 轴
+I skip=2	I 间隔=2
+I skip=3	I 间隔=3
+I skip=4	I 间隔=4
+J skip=2	J 间隔=2
+J skip=3	J 间隔=3
+J skip=4	J 间隔=4
+K skip=2	K 间隔=2
+K skip=3	K 间隔=3
+K skip=4	K 间隔=4
+Distance=1	距离=1
+Distance=2	距离=2
+Distance=3	距离=3
+Copyright© 1988-2025 Tecplot, Inc.  All rights reserved worldwide.	版权所有 © 1988–2025 Tecplot, Inc.，保留全球所有权利。
+Enter a number between 2 and 1000000 for the number of points to extract.	请输入要提取的点数（2 至 1000000）。
+Please enter a value between 2 and 1000000.	请输入 2 至 1000000 之间的值。
+An unknown error occurred. No zones were extracted.	发生未知错误，未提取任何区域。
+Extract Over Time	按时间提取
+Tecplot, Inc.  All rights reserved worldwide.	Tecplot, Inc. 保留全球所有权利。
+Create zones from currently defined contour lines.  Each contour level has the potential to create many independent lines.  For each contour level do the following:	同一级别可含多条曲线，请选择区域划分方式
+Create a separate zone for each independent line segment in each zone	按各区域内的独立线段分别建区
+Polyline Geometry Details	折线几何设置
+Rectangle Geometry Details	矩形几何设置
+Square Geometry Details	正方形几何设置
+Circle Geometry Details	圆形几何设置
+Ellipse Geometry Details	椭圆几何设置
+Image Geometry Details	图像几何设置
+Line Geometry Details	线段几何设置
+The length of non-white space portion of a line pattern.  This can only be set when the line pattern is not solid.	线型中非空白部分的长度，仅非实线可设置。
+The thickness of the geometry line.	几何对象的线宽。
+The coordinate system the geometry is defined in.	定义此几何对象所用的坐标系。
+If set to Viewport the geometry will be drawn outside of the frame.  If set to Frame the geometry will not be drawn outside of the frame.	选择视口时，几何对象可绘制到图帧外。选择图帧时，仅绘制图帧内的部分。
+The geometry will obey the visibility of the specified zone or map number.	几何对象随指定的区域或映射一同显示或隐藏。
+The geometry will appear in all frames that share the active frame's dataset.	在与当前图帧共用数据集的所有图帧中显示该几何对象。
+The line is drawn to the point of the arrow	线段延伸至箭头尖端
+Filled arrowhead.  The line is drawn only to the tail of the arrowhead.	实心箭头。线段只画到箭头底部。
+Unfilled arrowhead.  The line is drawn only to the tail of the arrowhead.	空心箭头。线段只画到箭头底部。
+The size of the arrowhead as a percentage of frame height.	箭头尺寸，以图帧高度的百分比表示。
+The angle of the arrowhead lines from the arrowhead point.	箭头两侧边线在尖端形成的夹角。
+Load Finite Element Analysis	加载有限元分析数据
+Select Zones and Variables	选择区域与变量
+Subdivide Zones	细分区域
+by Component	按部件
+by Element Type	按单元类型
+Auto Assign Strand IDs for Zones	自动为区域分配时间链编号
+Select Initial Plot	选择初始绘图
+Show First Zone Only	仅显示第一个区域
+Initial Plot Type	初始绘图类型
+FEA Loader Options	有限元加载选项
+Move All >>	全部移入 >>
+Move >>	移入 >>
+<< Move	<< 移出
+<< Move All	<< 全部移出
+<< Remove	<< 移除
+<< Remove All	<< 全部移除
+Variables from File	文件中的变量
+Zones from File	文件中的区域
+Load Data File Warning	加载数据文件警告
+The active frame has a data set.	当前图帧已有数据集。
+New Dataset	新建数据集
+General Text Loader	通用文本加载器
+General Text	通用文本
+Data Preview	数据预览
+File Import Instructions	文件导入设置
+FileName	文件名
+General Filters	通用筛选条件
+Config Files	配置文件
+View Processed Data	查看处理后的数据
+View Raw Data	查看原始数据
+Scan File	扫描文件
+Show Full Path	显示完整路径
+View Options	查看选项
+Variables Loaded	已加载变量
+Variables to skip	跳过的变量
+These filters apply to all lines in the input file	这些筛选条件适用于输入文件的所有行
+Ignore All Lines Starting With	忽略以下列内容开头的行
+Ignore All Lines Containing	忽略含有下列内容的行
+Ignore Char Column Position(s)	忽略指定字符列
+Ignore Specific Lines	忽略指定行
+Specify Value for Blanked Cell	指定空白单元格的值
+Data Import Instructions	数据导入设置
+Data Dimension	数据维度
+Data Filters	数据筛选
+Start Identification	起始标识
+Start at Line Number	起始行号
+First Line After Line With Keyword	包含关键词的行的下一行
+First All Numeric Line	第一个全为数字的行
+End Identification	结束标识
+End of File	文件末尾
+All Lines up to Line with Keyword	读取至含关键词的行
+Stop At Line Number	截止行号
+All Lines up to the First Non-numeric Line	读取至首个非数值行
+Specify Dimensions	指定维度
+Auto-Calculate IMax	自动计算 IMax
+Ignore Non-numeric Tokens	忽略非数值内容
+Allow Multiple Zones	允许多个区域
+Zones end on line with keyword	区域结束行关键词
+Start Keyword	起始关键词
+Start Line	起始行
+End Keyword	结束关键词
+End Line	结束行
+Data Identification	数据标识
+Block Format (All of V1, All of V2)	分块格式（先全部 V1，再全部 V2）
+Point Format (V1,V2,...Vn)	逐点格式（V1、V2、…、Vn）
+Data Value Delimiter	数据分隔符
+Variable Import Instructions	变量导入设置
+Enter Variable Names	输入变量名
+Scan for Variable Names	扫描变量名
+Delimiter	分隔符
+Variable Names: (separate by carriage return or comma)	变量名（用换行或逗号分隔）
+Select Variables to Load	选择要加载的变量
+Use First Line Containing Keyword	使用首个含关键词的行
+Use Line Number	使用行号
+Use Title	使用标题
+Title Text Delimeter	标题文本分隔符
+Line Number	行号
+Keyword	关键词
+Processed Data	处理后的数据
+Do not limit	不限制
+Limit lines displayed to	最多显示行数
+Auto Process	自动处理
+Show all non-processed lines	显示所有未处理的行
+Show variable names only	仅显示变量名
+Show variable names and data	显示变量名与数据
+Show data in blocks	分块显示数据
+Show data in columns	分列显示数据
+Start Line Number	起始行号
+End Line Number	结束行号
+Blanked Cell Value	空白单元格值
+Please enter a file name	请输入文件名
+Please enter a filename	请输入文件名
+I-Skip value	I 方向间隔
+Spreadsheet text files	电子表格文本文件
+Simple Spreadsheet File Loader	简单电子表格加载器
+Text Spreadsheet Loader	文本电子表格加载器
+Cannot open input file	无法打开输入文件
+No variables defined	未定义变量
+No zones defined	未定义区域
+No variables found	未找到变量
+No variables found in this file	此文件中未找到变量
+No data points found	未找到数据点
+No file selected	未选择文件
+No Variables selected	未选择变量
+Scanning File	正在扫描文件
+Operation canceled	操作已取消
+Adding Data	正在添加数据
+File scan cancelled	文件扫描已取消
+Excel Loader	Excel 加载器
+Please select one or more carpet data blocks	请选择一个或多个网格数据块
+Duplicate variable name found. Please enter unique variable names.	发现重复变量名，请为每个变量指定不同的名称。
+Please enter a unique variable name.	请输入未使用的变量名。
+I max must be geater than zero	I 的最大值必须大于零
+J max must be greater than zero	J 的最大值必须大于零
+K max must be greater than zero	K 的最大值必须大于零
+Number of nodes must be greater than zero	节点数必须大于零
+Number of elements must be greater than zero	单元数必须大于零
+No worksheets found in this file	文件中未找到工作表
+Not enough data points	数据点不足
+Scanning Excel file	正在扫描 Excel 文件
+This workbook is password protected	此工作簿受密码保护
+Not a valid XLS file	无效的 XLS 文件
+Importing Excel Data	正在导入 Excel 数据
+No variable selected	未选择变量
+Delete all zones?	删除所有区域吗？
+File not found	未找到文件
+Access denied. Check file permissions.	访问被拒绝，请检查文件权限。
+No frames selected	未选择图帧
+After data values	数据值之后
+Before data values	数据值之前
+Cell-centered variables exist.	存在单元中心变量。
+Write values in block format.	按分块格式写入数值。
+Convert to nodal variables.	转换为节点变量。
+Skip cell-centered variables.	跳过单元中心变量。
+Text Files	文本文件
+This file exists and will be replaced. Continue?	文件已存在，继续将覆盖该文件。是否继续？
+Export was canceled.	导出已取消。
+No data set available.	没有可用的数据集。
+No data set available in active frame.	当前图帧没有可用的数据集。
+No XY data set available in active frame.	当前图帧没有可用的 XY 数据集。
+Write Data as Text	将数据写为文本
+The current data set will be replaced. Continue?	当前数据集将被替换，是否继续？
+Warning: All current data will be lost. Continue?	警告，当前数据将全部丢失。是否继续？
+DEM Import	导入 DEM 数据
+DEM Loader	DEM 加载器
+Append To Current DataSet	追加到当前数据集
+DXF Loader	DXF 加载器
+Load DXF File	加载 DXF 文件
+Polylines	折线
+3D Faces	三维面
+Import as 3D	按三维导入
+Import as 2D	按二维导入
+Hide Invisible Layers	隐藏不可见图层
+Add Imported Items to Zone	将导入对象添加到区域
+EnSight Loader	EnSight 加载器
+Case File Name	算例文件名
+Case File	算例文件
+Browse for file	浏览文件
+Measured data	实测数据
+Model data	模型数据
+Choose whether to load model or measured data	选择加载模型数据或实测数据
+Load classic elements as polytope	将常规单元作为多胞体加载
+Kiva Loader	Kiva 加载器
+Load Kiva	加载 Kiva 数据
+Select Input Files	选择输入文件
+Kiva/GMV Input Files	Kiva/GMV 输入文件
+Velocity Vector	速度矢量
+Loading Options	加载选项
+Clear List	清空列表
+PLOT3D Loader	PLOT3D 加载器
+Extract Solution Times From File Names	从文件名提取求解时间
+Name File (Optional)	名称文件（可选）
+Function File(s)	函数文件
+Solution File(s)	求解结果文件
+Grid File(s)	网格文件
+Append to Existing Data Set	追加到已有数据集
+Uniform Grid Structure	均匀网格结构
+Assign New Strand IDs for Each Time Step	为每个时间步分配新时间链编号
+Assign Strand IDs for Zones	为区域分配时间链编号
+File Structure	文件结构
+Data Structure	数据结构
+Solution file style	求解结果文件格式
+File Organization	文件组织方式
+Manually Describe	手动指定
+Assume ASCII Files are Double Precision	将 ASCII 文件视为双精度
+Assume ASCII Files are I-Blanked	将 ASCII 文件视为带 IBlank 标记
+Data Subset	数据子集
+Grids Loaded (From Each Solution)	加载的网格（每个求解结果）
+Grid Set	网格集合
+Example:  1-5,7,12	示例  1-5,7,12
+PLY Polygon File Loader	PLY 多边形文件加载器
+Append data?	是否追加数据？
+No files were selected to load.	没有选择要加载的文件。
+No files were loaded.	未加载任何文件。
+The following extensions are unrecognized:	无法识别下列扩展名：
+Cannot append without an existing data set.	没有已有数据集，无法追加。
+Check disk space or permissions.	请检查磁盘空间或访问权限。
+Error reading file	读取文件出错
+File does not exist	文件不存在
+Invalid file name	无效的文件名
+Please select at least one type of DXF entity to import	请至少选择一种要导入的 DXF 实体类型
+Please enter a value	请输入数值
+Please select a file	请选择文件
+No data to display	没有可显示的数据
+No vars available	没有可用变量
+Loading file	正在加载文件
+Load ANSYS Results (FEA) File	加载 ANSYS Results 有限元文件
+Load ABAQUS Input (FEA) File	加载 ABAQUS Input 有限元文件
+Load ABAQUS .fil Data (FEA) File	加载 ABAQUS .fil Data 有限元文件
+Load ABAQUS Output Database (FEA) File	加载 ABAQUS Output Database 有限元文件
+Load LSTC/DYNA Input (FEA) File	加载 LSTC/DYNA Input 有限元文件
+Load LSTC/DYNA Taurus State Database (FEA) File	加载 LSTC/DYNA Taurus State Database 有限元文件
+Load MSC/NASTRAN Bulk Data (FEA) File	加载 MSC/NASTRAN Bulk Data 有限元文件
+Load MSC/NASTRAN Output2 (FEA) File	加载 MSC/NASTRAN Output2 有限元文件
+Load MSC/Patran Neutral (FEA) File	加载 MSC/Patran Neutral 有限元文件
+Load PTC/Mechanica Design Study (FEA) File	加载 PTC/Mechanica Design Study 有限元文件
+Load SDRC/IDEAS Universal (FEA) File	加载 SDRC/IDEAS Universal 有限元文件
+Load 3D Systems STL (FEA) File	加载 3D Systems STL 有限元文件
+Load EnSight (FEA) File	加载 EnSight 有限元文件
+Load StarCCM (FEA) File	加载 StarCCM 有限元文件
+Load OpenFOAM (FEA) File	加载 OpenFOAM 有限元文件
+Load ANSYS CFX (FEA) File	加载 ANSYS CFX 有限元文件
+Import Excel File - Step 1	导入 Excel 文件 · 第 1 步
+Import Excel File - Step 2	导入 Excel 文件 · 第 2 步
+Import Excel File - Step 3	导入 Excel 文件 · 第 3 步
+Import Excel File - Step 4	导入 Excel 文件 · 第 4 步
+CGNS Data Loader	CGNS 数据加载器
+FLOW-3D Data Loader	FLOW-3D 数据加载器
+VTK Data Loader	VTK 数据加载器
+VTM Data Loader	VTM 数据加载器
+VTU Data Loader	VTU 数据加载器
+VTP Data Loader	VTP 数据加载器
+VTR Data Loader	VTR 数据加载器
+VTI Data Loader	VTI 数据加载器
+PVD Data Loader	PVD 数据加载器
+TRIX Data Loader	TRIX 数据加载器
+CSV Data Loader	CSV 数据加载器
+HDF Data Loader	HDF 数据加载器
+HDF5 Data Loader	HDF5 数据加载器
+Exodus Data Loader	Exodus 数据加载器
+TELEMAC Data Loader	TELEMAC 数据加载器
+Fluent Data Loader	Fluent 数据加载器
+CONVERGE Output File Data Loader	CONVERGE 输出文件 数据加载器
+CONVERGE HDF5 Data Loader	CONVERGE HDF5 数据加载器
+FVCOM Data Loader	FVCOM 数据加载器
+OpenFOAM Data Loader	OpenFOAM 数据加载器
+STL Data Loader	STL 数据加载器
+DXF Data Loader	DXF 数据加载器
+DEM Data Loader	DEM 数据加载器
+PLOT3D Data Loader	PLOT3D 数据加载器
+Licensing	许可管理
+Product Licensing	产品许可管理
+Tecplot 360 EX 2025 R2 Licensing	Tecplot 360 EX 2025 R2 许可管理
+Current license information	当前许可信息
+License options	许可选项
+Evaluation	试用
+Activation code	激活码
+Network license server	网络许可服务器
+License file	许可证文件
+Status	状态
+Invalid	无效
+Expiration	到期时间
+License	许可证
+Click Begin Evaluation to start your free trial.	单击“开始试用”即可免费试用。
+Open License File	打开许可证文件
+License key	许可密钥
+Please enter the name of the computer on which the license manager is installed. The license manager is installed separately from your product.	请输入安装许可管理器的计算机名称。许可管理器需单独安装。
+License server name	许可服务器名称
+Port number	端口号
+Please enter an activation code	请输入激活码
+Valid	有效
+Roaming	漫游
+Attempting to connect to the license server	正在连接许可服务器
+Licensing changes are not allowed while roaming.  Connect to your network and go to Help > License Roaming to end roaming.	漫游期间无法更改许可设置。请连接网络，打开“帮助 → 许可证漫游”并结束漫游。
+When roaming, you can only use one instance of the product.	漫游期间只能运行一个程序实例。
+Request License	申请许可证
+Copy and Paste License File Here.	请将许可证文件内容粘贴到此处。
+Begin Evaluation	开始试用
+Roaming expiration	漫游到期时间
+Roaming info	漫游信息
+License roaming is not allowed because you are not connected to the license server.	尚未连接许可服务器，无法使用许可证漫游。
+License roaming is disabled on your network license.	当前网络许可证已禁用漫游。
+License roaming is not allowed on single-user licenses.	单用户许可证不支持漫游。
+Roaming is active	漫游已启用
+End Roam	结束漫游
+Max roam	最长漫游时间
+Begin Roam	开始漫游
+Offline Activation	离线激活
+Install License File	安装许可证文件
+Save Host ID	保存主机 ID
+Select Your License File	选择许可证文件
+For help, contact	如需帮助，请联系
+Today	今天
+Time remaining	剩余时间
+Show Z-Axis	显示 Z 轴
+Show Y-Axis	显示 Y 轴
+Unable to render offscreen image	无法离屏渲染图像
+Printing failed	打印失败
+Error writing data file	写入数据文件时出错
+Unable to write layout file.	无法写入布局文件。
+ASCII options	ASCII 文本选项
+Failed to load zone metrics.	加载区域度量信息失败。
+Cannot allocate scratch space for streamtraces	无法为流线分配临时空间
+Note: axes cannot be dependent on one another when using log scale.	使用对数刻度时，坐标轴不能相互依赖。
+Error creating rectangular zone	创建矩形区域时出错
+Failed to create rectangular zone	创建矩形区域失败
+One or more frames is outside the paper.  Do you want to fit all frames inside the paper?	有图帧超出纸张范围。是否将所有图帧调整到纸张范围内？
+Minimum value must be less than the maximum for the load on demand memory threshold.	按需加载的内存阈值下限必须小于上限。
+Invalid regular expression.	正则表达式无效。
+Out of memory.	内存不足。
+Invalid or unterminated escape sequence.	转义序列无效或不完整。
+Regular expression is too large.	正则表达式过长。
+Raster Metafiles	栅格图元文件
+FLASH Files	Flash 文件
+Zone set is not valid.	区域集合无效。
+Variable set is not valid.	变量集合无效。
+Frame set is not valid.	图帧集合无效。
+Specified frame does not exist in current dataset.	当前数据集中不存在指定图帧。
+Must load at least one variable	必须至少加载一个变量
+No numeric data was found in this file.	此文件中未找到数值数据。
+No data section found in this file	此文件中未找到数据段
+Please enter a starting identification keyword.	请输入起始标识关键词。
+Please enter an ending identification keyword.	请输入结束标识关键词。
+Open with Advanced Options	使用高级选项打开
+No data loaded	未加载数据
+No selection	未选择
+No data available	无可用数据
+Please select one or more zones	请选择一个或多个区域
+No case file has been specified.	尚未指定算例文件。
+File has zero length	文件为空
+No entities found in this DXF file	该 DXF 文件中没有实体
+Loading Selected files	正在加载所选文件
+Please enter a valid number	请输入有效数值
+Invalid node value	节点值无效
+Press OK to continue.	单击“确定”继续。
+Scanning worksheet(s) for carpet and table data	正在扫描工作表中的网格和表格数据
+Error reading file. File may be corrupt	读取文件出错，文件可能已损坏
+Too many open files	打开的文件过多
+Not enough memory to open file.	没有足够的内存打开文件。
+Load Macro File	加载宏文件
+Open Macro File	打开宏文件
+Save Macro File	保存宏文件
+Warning: The zone numbers for the zones in this file may have changed due to a recent upgrade of a third party component. This may cause styles applied to specific zones by number to be applied to different zones than before. These changes may affect your layout/macro result. See loader help for more details.	警告，第三方组件升级后，此文件中的区域编号可能已改变。按编号指定的样式可能应用到其他区域，影响布局或宏的结果。详情请查看加载器帮助。
+These changes may affect your layout/macro result. See loader help for more details.	这些变化可能影响布局或宏的结果。详情请查看加载器帮助。
+Please contact Tecplot support to obtain a product that supports this feature.	请联系 Tecplot 技术支持，获取支持此功能的产品。
+Load MSC/NASTRAN Bulk Data File	加载 MSC/NASTRAN 结构数据文件
+Select File Type	选择文件类型
+Choose File Type	选择文件类型
+Animation output	动画输出
+Create new dataset	新建数据集
+Choose Variables to Load	选择要加载的变量
+No file name specified	未指定文件名
+FEA data loader	有限元数据加载器
